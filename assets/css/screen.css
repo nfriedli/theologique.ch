@@ -1,22 +1,24 @@
 :root {
     color-scheme: light dark;
 
-    --bg: hsl(216, 50%, 98%);
-    --light: hsl(216, 25%, 90%);
-    --txt: hsl(216, 50%, 15%);
+    --bg: #FFF;
+    --light: #EEE;
+    --txt: #222;
 
-    --link: hsl(216, 100%, 30%);
-    --active: hsl(336, 100%,30%);
+    --link: #88F;
+    --visited: #8F8;
+    --active: #F88;
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --bg: hsl(216, 25%, 5%);
-        --light: hsl(216, 50%, 20%);
-        --txt: hsl(216, 75%, 95%);
-
-        --link: hsl(216, 100%, 80%);
-        --active: hsl(336, 100%, 60%);
+        --bg: #000;
+        --light: #222;
+        --txt: #FFF;
+        
+        --link: #88F;
+        --visited: #8F8;
+        --active: #F88;
     }
 }
 
@@ -70,15 +72,21 @@ footer {
 }
 
 a {
-    color: var(--link);
-    text-decoration-thickness: .1em;
+    text-decoration-skip-ink: none;
+    color: inherit;
+    text-decoration-color: var(--link);
+    text-decoration-thickness: .25em;
     text-underline-offset: .1em;
 }
 
 a:focus {
-    outline: .5em solid currentColor;
-    outline-offset: .2em;
+    outline: .5em solid var(--active);
+    outline-offset: .25em;
     text-decoration: none;
+}
+
+a:visited {
+    text-decoration-color: var(--visited);
 }
 
 a:hover {
@@ -86,7 +94,7 @@ a:hover {
 }
 
 a:active {
-    color: var(--active);
+    text-decoration-color: var(--active);
 }
 
 a[aria-current="page"] {
