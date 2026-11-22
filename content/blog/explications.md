@@ -56,8 +56,9 @@ Jusqu’à l’épisode 5 (de mémoire) où on passe d’un truc mystérieux et
 Sentant le truc venir, je me suis promis que s’il y avait la moindre explication, j’abandonnais.
 J’ai donc arrêté là, en plein milieu de l’épisode.
 
-Jean-Luc Gadreau semble avoir trouvé dans [Sermons de minuit… un ange passe](https://regardsprotestants.com/culture/sermons-de-minuit-un-ange-passe/).
-Il faut de tout pour faire un monde; certaines personnes ont supporté 6 saisons du navet [The Chosen](https://fr.wikipedia.org/wiki/The_Chosen_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)).
+Jean-Luc Gadreau semble avoir trouvé du bon dans [Sermons de minuit… un ange passe](https://regardsprotestants.com/culture/sermons-de-minuit-un-ange-passe/).
+Il faut de tout pour faire un monde. 
+Il paraît que certaines personnes ont supporté 6 saisons du navet [The Chosen](https://fr.wikipedia.org/wiki/The_Chosen_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)).
 
 ---
 
