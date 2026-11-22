@@ -1,24 +1,22 @@
 :root {
     color-scheme: light dark;
 
-    --bg: #F7F9FC;
-    --light: #E5EAF0;
-    --txt: #262F3C;
+    --bg: hsl(216, 50%, 98%);
+    --light: hsl(216, 25%, 90%);
+    --txt: hsl(216, 50%, 15%);
 
-    --link: #00E;
-    --visited: #551A8B;
-    --active: #EE0000;
+    --link: hsl(216, 100%, 30%);
+    --active: hsl(336, 100%,30%);
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --bg: #0A0F1A;
-        --light: #161E30;
-        --txt: #D8DEE8;
+        --bg: hsl(216, 25%, 5%);
+        --light: hsl(216, 50%, 20%);
+        --txt: hsl(216, 75%, 95%);
 
-        --link: #8ab4f8;
-        --visited: #c58af9;
-        --active: #ff8b8b;
+        --link: hsl(216, 100%, 80%);
+        --active: hsl(336, 100%, 60%);
     }
 }
 
@@ -81,10 +79,6 @@ a:focus {
     outline: .5em solid currentColor;
     outline-offset: .2em;
     text-decoration: none;
-}
-
-a:visited {
-    color: var(--visited);
 }
 
 a:hover {
