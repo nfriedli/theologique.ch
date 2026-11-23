@@ -7,7 +7,7 @@
     --txt: #000;
     --txt2: #444;
 
-    --alert: red;
+    --alert: #B22;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,7 +17,7 @@
         --txt: #FFF;
         --txt2: #CCC;
 
-        --alert: yellow;
+        --alert: #FD0;
     }
 }
 
@@ -28,8 +28,8 @@
 }
 
 ::selection {
-    background: yellow;
-    color: black;
+    background: #FF0;
+    color: #000;
 }
 
 html {
@@ -76,7 +76,7 @@ a {
     text-underline-offset: .15em;
 }
 
-:is(a, button, input, summary):focus-visible {
+:is(a, summary):focus-visible {
     outline: .25em solid var(--alert);
     outline-offset: .25em;
     text-decoration: none;
