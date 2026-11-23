@@ -1,8 +1,19 @@
 body {
     font-family: "Roboto", "Inter", system-ui, sans-serif;
+    font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+a {
+    font-variant-numeric: lining-nums proportional-nums;
 }
 
 code,
 time {
     font-family: "JetBrains Mono", "Roboto Mono", ui-monospace, "Cascadia Mono", "Cascadia Code", "Consolas", monospace;
+}
+
+code, 
+table,
+time {
+    font-variant-numeric: lining-nums tabular-nums;
 }

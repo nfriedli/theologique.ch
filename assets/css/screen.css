@@ -159,7 +159,7 @@ hr {
 }
 
 blockquote {
-    border-inline-start: .1rem solid var(--medium);
+    border-inline-start: .15rem solid var(--medium);
     margin-block: 2rem;
     margin-inline: 0;
     padding-inline: 1rem;
@@ -197,7 +197,7 @@ code {
 
 pre {
     border-radius: .2rem;
-    border: .1rem solid var(--txt2);
+    border: .15rem solid var(--txt2);
     overflow-x: auto;
     padding: .5rem 1rem;
 }
@@ -217,7 +217,7 @@ form {
 input {
     background: var(--bg);
     color: var(--txt);
-    border: .1rem solid var(--txt2);
+    border: .15rem solid var(--txt2);
     font-family: inherit;
     font-size: 1.5rem;
     padding: .5rem;
@@ -230,7 +230,7 @@ input::placeholder {
 }
 
 details {
-    border: .1rem solid var(--txt2);
+    border: .15rem solid var(--medium);
     border-radius: .2rem;
     margin-block: 1rem;
     padding: .5rem 1rem;
