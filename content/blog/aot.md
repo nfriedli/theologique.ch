@@ -75,8 +75,10 @@ Et surtout de désindexer (via la Google Search Console) et supprimer l’ancien
 
 Ce que je dis depuis 10+ années, c’est qu’il faut absolument des **données cohérentes en ligne**.
 C’est nécessaire pour les internautes, les moteurs de recherche et, désormais, les IA génératives.
+Rendre justice au bon travail d’une association, c’est aussi lui donner toutes ses chances sur le web.
 
 J’en profite pour rappeler que **ce que je vois n’est pas la réalité de ce qui est en ligne**.
 Les moteurs de recherche et les IA voient plus que moi, mieux que moi, autre chose que moi.
 Comme ce sont ces outils qui renvoient aujourd’hui la majorité des réponses aux internautes, nous avons besoin de plus de clarté.
 Sans tarder.
+
