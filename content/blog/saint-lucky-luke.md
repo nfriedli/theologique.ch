@@ -1,6 +1,6 @@
 ---
 title: Saint Lucky Luke
-description: Cette histoire de Lucky Luke est une succession de gags. Mais il n’y a tout simplement pas d’histoire. C’est fade, décevant et dispensable.
+description: Cet album de Lucky Luke est une succession de gags. Mais il n’y a tout simplement pas d’histoire. C’est fade, décevant et dispensable.
 date: 2026-11-24
 images: 
 - https://cdn.pixabay.com/photo/2020/08/13/13/54/revolver-5485277_1280.jpg
@@ -8,11 +8,12 @@ images:
 
 J’ai lu *Saint Lucky Luke* par Achdé et Jul.
 Comme c’est une bande dessinée qui traite de religieux, j’en laisse un mot ici.
+Pas une critique, juste un mot...
 
 Le pape en a reçu un exemplaire.
 En plus du sujet, c’est donc un remarquable attrape-gogo pour les médias religieux.
 Ils tombent dans le panneau avec l’intelligence d’Averell Dalton.
-L’indigence de leurs critiques ne mérite pas de liens.
+L’indigence de leurs analyses ne mérite pas de liens.
 
 J’écris cette page de mémoire, sans avoir l’album sous les yeux, ni les autres dont je parle.
 C’était nécessaire pour arriver à mettre des mots sur l’impression de manque de densité que j’avais en le refermant.
