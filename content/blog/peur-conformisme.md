@@ -73,7 +73,7 @@ En produisant le même visuel que ses concurrents, le conformisme rend invisible
 
 La peur pousse à faire toujours plus et s’épuiser.
 En faire plus pour devenir encore plus banal et encore moins identifiable.
-Donc devoir en faire encore plus...
+Donc devoir en faire encore plus…
 
 Être comme mes semblables en tant qu’individu qui espère ne rien rater, ce n’est pas bien grave.
 Être comme mes concurrents en tant que créatrice ou créateur est l’assurance de son inexistence.

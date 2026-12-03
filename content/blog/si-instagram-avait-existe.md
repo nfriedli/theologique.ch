@@ -43,7 +43,7 @@ Ou alors de plusieurs images, par exemple:
 - 1+ publications de Luther
 
 Il me semble que le travail additionnel pour le titre et la publication serait minime par rapport à la création du profil.
-Mais ce n’est pas moi qui fait...
+Mais ce n’est pas moi qui fait…
 
 Surtout, j’aurais utilisé un hashtag plus spécifique que les actuels.
 Mais assez générique, donc pas limité aux réformateurs et réformatrice.
@@ -67,7 +67,7 @@ Notamment par les noms de fichiers et le `alt` des images.
 Et surtout, ça pallierait une faiblesse congénitale d’Instagram.
 **Dans Insta, le texte en commentaire porte sur toute la publication.**
 Il n’y a pas un texte par image.
-Et les liens... toujours les liens!
+Et les liens… toujours les liens!
 
 Bien entendu, si ma proposition de série ci-dessus était utilisée, ce serait encore plus fort.
 Chaque page web aurait **du texte et des images sur un seul thème**.

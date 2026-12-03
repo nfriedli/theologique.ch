@@ -34,6 +34,9 @@ Le bouquin de Minier fait plus de 400 pages, je ne vais tout de même pas me ri
 En insistant bien, la pièce va finir par tomber.
 Poubelle.
 
+[Diane](https://dianefriedli.ch/) a lu *Glacé* du même auteur. 
+Elle n’a pas trouvé bon; lecture déconseillée.
+
 ## Rappel pédagogique
 
 Un autre procédé que je déteste, c’est l’explication dialoguée dans *Les Experts: Miami*.

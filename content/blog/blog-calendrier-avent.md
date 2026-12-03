@@ -14,10 +14,12 @@ Et c’est la période de l’[Avent Autrement](https://avent-autrement.ch/), à
 De là à imaginer proposer un calendrier de l’Avent, il n’y a qu’un pas.
 Je ne sais pas encore si je le franchirai, parce qu’il n’est pas anodin.
 
+{{< details summary="Ma décision">}}
 Ma motivation n’était pas très grande.
 Celle des personnes à qui j’en ai parlé non plus. 
-**J’ai renoncé à proposer un calendrier de l’Avent.**
+J’ai renoncé à proposer un calendrier de l’Avent.
 La brève [Trop de bruit pour l’Avent](https://jeromeg.ch/2026/11/30/breve-trop-de-bruit-pour-lavent/) de Jérôme Grandet est intéressante, comme les liens qu’elle propose.
+{{</ details >}}
 
 ## Calendrier collectif
 

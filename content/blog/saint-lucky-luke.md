@@ -8,7 +8,7 @@ images:
 
 J’ai lu *Saint Lucky Luke* par Achdé et Jul.
 Comme c’est une bande dessinée qui traite de religieux, j’en laisse un mot ici.
-Pas une critique, juste un mot...
+Pas une critique, juste un mot…
 
 Le pape en a reçu un exemplaire.
 En plus du sujet, c’est donc un remarquable attrape-gogo pour les médias religieux.
@@ -25,7 +25,7 @@ Sans qu’il ne soulève ce que je pense être le fond du problème.
 Ce n’est pas désagréable à lire.
 Il y a quelques gags sympathiques.
 Le début par la fin est bien trouvé.
-Mais...
+Mais…
 
 Mais je n’ai trouvé aucun génie dans le dessin.
 En relisant tous les Lucky Luke quand mes enfants étaient petits, je suis souvent resté ébahi par des planches monochromes.
