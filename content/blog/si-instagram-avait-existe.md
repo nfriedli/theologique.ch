@@ -43,7 +43,7 @@ Ou alors de plusieurs images, par exemple:
 - 1+ publications de Luther
 
 Il me semble que le travail additionnel pour le titre et la publication serait minime par rapport à la création du profil.
-Mais ce n’est pas moi qui fait…
+Mais ce n’est pas moi qui fais…
 
 Surtout, j’aurais utilisé un hashtag plus spécifique que les actuels.
 Mais assez générique, donc pas limité aux réformateurs et réformatrice.
@@ -87,7 +87,7 @@ Ce qui paraît être de la vulgarisation large est finalement un bon moment pour
 Ce n’est pas un reproche, mais **il faut en avoir conscience**.
 
 En passant, je signale que la faiblesse d’Instagram sur le texte général pour toute la publication montre bien ses limites.
-À défaut d’une autre possibilité, il faut mettre une phrase explicative dans les images et je trouve peu élégant.
+À défaut d’une autre possibilité, il faut mettre une phrase explicative dans les images et je trouve ça peu élégant.
 
 On s’accommode ainsi des limites d’un outil au point de s’y enfermer et d’y enfermer les internautes.
 Pour vulgariser, la publication conjointe sur un blog serait bien meilleure et à très faible coût.

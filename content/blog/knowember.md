@@ -68,7 +68,7 @@ Mais mon bureau n’a pas cette vue.
 ## De quoi parle principalement mon blog
 
 Mon blog, malgré son nom, parle assez peu de théologie.
-Il propose plutôt des courts regards sur le web et la société du point de vue d’un théologien protestant réformé.
+Il propose plutôt de courts regards sur le web et la société du point de vue d’un théologien protestant réformé.
 
 Certain·e·s trouvent que ce n’est pas très intéressant parce qu’il n’y a ni exégèse ni étymologie.
 D’autres apprécient ce regard un peu décalé dont on me dit qu’il apporte beaucoup.

@@ -55,24 +55,23 @@ Selon le contexte, je pense très utiles les pages (pas encore toutes rédigées
 - [/blogroll](/blogroll/) pour **recommander** d’autres sites et leur donner du crédit aux yeux des internautes et des moteurs de recherche.
 - [/colophon](/colophon/) pour expliquer les **choix techniques** d’un site.
   Dans mon cas, je considère cela comme essentiel.
-- [/death](/death/) avec mes directives anticipées (en cas d’incapacité) et de don d’organe (en cas de décès).
-- `/slashes` pour **lister** l’ensemble des pages de manière simple (c’est la page sur laquelle vous vous trouvez présentement).
+- [/death](/death/) avec mes directives anticipées (**en cas d’incapacité**) et de don d’organe (**en cas de décès**).
+- [/slashes](/slashes/) pour **lister** l’ensemble des pages de manière simple.
 - [/privacy](/privacy/) pour pratiquer la **transparence** dans l’utilisation des données.
 
 ## Page superflue
 
 Dans ma pratique, je considère comme inutile:
 
-- [/now](/now/) pour dire ce que vous êtes **en train de faire** [en ce moment](https://encemoment.site/).
-  Sur mon blog, je pense que l’actualité devrait être assez explicite pour ne pas rédiger une telle page.
+- [/now](/now/) pour dire ce que vous êtes **en train de faire** en ce moment.
 
 ## Pour la suite
 
 Cette page sera maintenue.
-Des liens seront ajoutés quand les nouvelles pages seront créées.
-Et je vais essayer d’affiner l’utilité de chaque page.
+Des liens seront ajoutés quand les nouvelles pages seront créées (c’est fait).
+Et je vais essayer d’affiner l’utilité de chaque page (c’est fait).
 
 Je suis disponible pour celles et ceux qui souhaitent des conseils dans le développement de leurs *slash pages*.
 
-Je pense notamment à l’idée de travailler sur `/verify` ou sur une page spécifique à inventer pour se passer de la dépendance inutile à Linktree.
+Je pense notamment à l’idée de travailler sur `/verify` ou sur une page spécifique à inventer pour se passer de dépendances inutiles à Linktree.
 Toute personne qui possède un nom de domaine ou un blog peut trouver de meilleures solutions pour se faire connaître et se rendre crédible sur le web.

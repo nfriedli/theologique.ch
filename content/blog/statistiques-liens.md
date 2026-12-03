@@ -1,6 +1,6 @@
 ---
 title: Du bon usage des statistiques
-description: Je n’utilise plus de statistiques sur theologique.ch, sinon les logs du serveur Apache fournis par mon hébergeur Informaniak.
+description: Je n’utilise plus de statistiques sur theologique.ch, sinon les logs du serveur Apache fournis par mon hébergeur Infomaniak.
 date: 2026-11-14
 lastMod: 2026-11-19
 images: 

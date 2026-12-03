@@ -59,7 +59,7 @@ Je ne pense pas non plus que les Églises soient absentes de ce débat.
 Elles ont publié des lignes directrices dans [L’humanité à l’ère numérique](https://menschlichkeit-digital.ch/?lang=fr).
 Elles ont proposé un panorama [L’IA et les Églises. Positionnements théologiques et enjeux éthiques](https://www.eks-eers.ch/fr/2026/01/28/ia-et-les-eglises/) bourré de liens.
 
-Mais je ne pense pas non plus que les Églises sont particulières.
+Mais je ne pense pas non plus que les Églises soient particulières.
 Les grands enjeux de société posés par l’intelligence artificielle sont *aussi* posés aux Églises.
 Mais pas *spécifiquement* aux Églises.
 Tant les enjeux techniques, qu’écologiques ou éthiques.

@@ -69,7 +69,7 @@ De publier quelques contenus.
 Sur ce faux site, X Y va proposer un formulaire de contact (qui renverra les mails à `x.y@gmail.com`).
 Il ne serait pas possible d’envoyer des mails à `x.y@z.ch` qui ne les recevrait pas.
 C’est là toute l’astuce.
-X Y ne peut pas relever l’adresse `x.y@z.ch`, mais peut relever son adresse `x.y@gmail.com`
+X Y ne peut pas relever l’adresse `x.y@z.ch`, mais peut relever son adresse `x.y@gmail.com`.
 
 L’usurpation deviendra soudainement plus complexe quand il faudra «faire du faux» avec les serveurs de l’institution Z.
 

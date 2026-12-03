@@ -22,10 +22,10 @@ Je continue ma lecture et en page 17, c’est l’accident:
 >
 > *Car ce n’était pas un animal qui gisait sur la route: c’était un homme.*
 
-L’italique n’est pas de moi.
+La mise en exergue n’est pas de moi.
 Me répéter ce qui était clair ne semble pas suffisant, il faut **insister** sur ce que je *dois* absolument vraiment bien comprendre.
 
-Puis, cette fameuse page 27 (l’italique n’est non plus de moi):
+Puis, cette fameuse page 27 (la mise en exergue n’est pas non plus de moi):
 
 > Ce n’était pas seulement un jeu d’ombre et de lumière, non: *le jeune homme avait la peau noire*.
 

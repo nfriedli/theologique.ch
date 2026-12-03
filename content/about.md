@@ -69,7 +69,7 @@ Il a été réalisé avec Hugo et présente quelques raffinements techniques int
 Depuis plusieurs années, son succès ne se dément pas.
 
 Je suis webmaster du calendrier œcuménique l’[Avent Autrement](https://avent-autrement.ch/) depuis ses débuts en ligne.
-Durant le mois de décembre, j’envoie chaque jour une newsletter à 2000+ abonné·e.s.
+Durant le mois de décembre, j’envoie chaque jour une newsletter à 2000+ abonné·e·s.
 
 J’essaie d’actualiser au mieux les lieux protestants sur Google Maps.
 J’y publie régulièrement des photos, corrige des horaires et autres informations, etc.

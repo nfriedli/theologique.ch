@@ -11,7 +11,13 @@ Point final.
 
 ## Statistiques
 
-theologique.ch n’utilise pas de statistiques (sinon les *logs* du serveur mentionnés sous Hébergement).
+theologique.ch n’utilise pas de statistiques (sinon les *logs* du serveur mentionnés ci-dessous).
+
+Je me réserve le droit d’activer des statistiques éthiques fournies par [Plausible](https://plausible.io/) sans préavis.
+Ce service est respectueux de votre vie privée:
+
+- [Privacy policy](https://plausible.io/privacy)
+- [Data policy](https://plausible.io/data-policy)
 
 ## Cookies
 
@@ -21,9 +27,6 @@ theologique.ch n’utilise pas de cookies.
 
 theologique.ch n’impose pas de systèmes qui collectent des données personnelles ou qui permettent de vous identifier.
 Le moyen privilégié pour s’abonner à theologique.ch est l’utilisation anonyme du flux RSS.
-
-Une [chaîne WhatsApp](/chaine-whatsapp/) existe, à vos risques et périls.
-Toutes les mises en garde sont sur la page de présentation.
 
 ## Services tiers
 

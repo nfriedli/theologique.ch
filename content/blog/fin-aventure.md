@@ -26,7 +26,7 @@ Et pourtant, il publie un lien vers un statut Facebook sur WhatsApp plutôt qu�
 
 Et pourtant, elle publie une vidéo directement dans WhatsApp et fait en sorte que personne ne passe sur son site pourtant riche.
 
-Et pourtant, il publie des excellents résumés uniquement sur Instagram alors qu’ils seraient des perles pour le référencement (SEO) de son blog.
+Et pourtant, il publie d’excellents résumés uniquement sur Instagram alors qu’ils seraient des perles pour le référencement (SEO) de son blog.
 
 De telles stratégies sans aucun sens, ce ne sont plus des stratégies; c’est de l’art.
 

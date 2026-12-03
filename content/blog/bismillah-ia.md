@@ -23,7 +23,7 @@ On trouvera un exemple boulanger dans l’article [Qui pourra s’offrir du 100%
 
 C’est moche, c’est souvent imprécis, voire franchement faux.
 
-Lors de la *Fête de Vendanges* de Neuchâtel, mon fils a décidé de ne pas consommer auprès des stands qui présentent leur produit par IA.
+Lors de la *Fête des Vendanges* de Neuchâtel, mon fils a décidé de ne pas consommer auprès des stands qui présentent leur produit par IA.
 Avant tout parce que c’est laid.
 Et aussi parce qu’il n’y a aucun sens à soutenir celles et ceux qui ne se donnent pas un minimum de peine.
 Intéressant.

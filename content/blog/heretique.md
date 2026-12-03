@@ -20,7 +20,7 @@ draft: true
 
 
 
-Je ne me trompe jamais quand je signale un faiblesse, un problème, etc.
+Je ne me trompe jamais quand je signale une faiblesse, un problème, etc.
 
 Mais cela ne signifie pas que j’ai la bonne réponse.
 

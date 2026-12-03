@@ -9,6 +9,8 @@ Comme mon idée est de publier [100 billets en 1 année](/100daystooffload/) s
 
 ## Pour vous abonner à la chaîne
 
+==La chaîne WhatsApp theologique.ch n’existe plus mais la FAQ (foire aux questions) reste utile!==
+
 Voici le lien vers la [chaîne WhatsApp theologique.ch](https://whatsapp.com/channel/0029Vb9TN1O90x2tXORiIC03).
 
 Abonnement gratuit.  

@@ -54,5 +54,6 @@ Pour signaler un abus:
 - [aide aux victimes en Suisse](https://www.aide-aux-victimes.ch/fr/)
 - [service d’aide aux victimes (SAVI) dans le canton de Neuchâtel](https://savi-ne.ch/)
 - [signalement d’abus dans l’EREN](https://www.eren.ch/signalement-abus/) (Église réformée évangélique du canton de Neuchâtel)
+- [FPPLA (Fondation pour la prévention, la protection et la lutte contre les abus)](https://fppla.ch/) pour l’EERV (Vaud), l’EPG (Genève) et l’EREV (Valais)
 
 {{< /details >}}
