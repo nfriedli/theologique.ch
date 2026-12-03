@@ -78,4 +78,4 @@ Pour s’entendre dire, encore, toujours: «Mais nous avons besoin de formations
 
 Ce serait au moins une belle occasion d’interdire les lamentables images générées par IA.
 Vous savez, celles qui repoussent les personnes qu’elles espèrent séduire.
-J’en ai déjà parlé dans [Bismillah, c’est de l’IA!](https://theologique.ch/blog/bismillah-ia/).
+J’en ai déjà parlé dans [Bismillah, c’est de l’IA!](/bismillah-ia/).

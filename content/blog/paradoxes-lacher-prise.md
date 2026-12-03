@@ -72,7 +72,7 @@ Je ne sais pas ce qu’est la «vraie théologie».
 Mais je sais que c’est quelque chose de meilleur que ce que je suis capable de produire.
 
 Je lis les blogs d’[Elio Jaillet](https://eliojaillet.ch/) ou [Jérôme Grandet](https://jeromeg.ch/).
-Je suis d’autres [blogs incontournables](/blog/blogs-incontournables/)
+Je suis d’autres [blogs incontournables](/blogs-incontournables/)
 Mon problème, c’est que je sais lire.
 C’est pourquoi j’ai encore moins envie de publier.
 Fausse modestie?
@@ -101,7 +101,7 @@ J’en suis usé.
 
 *Le* paradoxe de toute cette histoire, c’est que je publie sur le web, avec quelques considérations théologiques.
 
-En écrivant [100publications en 365 jours](/blog/100daystooffload/), je me suis donné une énième dernière chance.
+En écrivant [100publications en 365 jours](/100daystooffload/), je me suis donné une énième dernière chance.
 `#100DaysToOffload` est au fond un formidable exercice de lâcher-prise.
 
 Mettre en ligne des brouillons, des bafouilles, des réflexions en cours, des billets imparfaits, de la théologie du *Café du Commerce*. etc. c’est libératoire.

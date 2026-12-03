@@ -4,7 +4,7 @@ description: Utiliser Wikipédia, c’est bien. Y contribuer, c’est mieux. Com
 date: 2026-10-28
 ---
 
-Dans mon billet d’hier, [Bismillah, c’est de l’IA!](/blog/bismillah-ia/), je disais qu’un débat d’admissibilité était en cours.
+Dans mon billet d’hier, [Bismillah, c’est de l’IA!](/bismillah-ia/), je disais qu’un débat d’admissibilité était en cours.
 En gros, faut-il que la page «Bismillah, c’est les ténèbres» entre ou non dans Wikipédia?
 Est-ce qu’il s’agit d’une expression qui sera oubliée demain ou un sujet qui fera date?
 Ce genre de débat est typiquement wikipédien.

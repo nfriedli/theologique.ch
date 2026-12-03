@@ -109,7 +109,7 @@ Quand je ne serai plus de cet avis, je le ferai disparaître.
 Comme les versions précédentes.
 
 Je me fiche pas mal des statistiques.
-En écrivant [Démontrer sa bonne foi](/blog/bonne-foi/) hier, je souhaitais défroisser mes idées.
+En écrivant [Démontrer sa bonne foi](/bonne-foi/) hier, je souhaitais défroisser mes idées.
 C’est fait, ça en valait la peine.
 
 La [newsletter des liens du CIDOC](https://cidoc.ch/liens/newsletter-des-liens/archive/listing) (Centre pour l’information et la documentation chrétiennes) vient de relayer plusieurs de mes billets.
@@ -117,7 +117,7 @@ Le signe que certaines publications méritent d’être diffusées plus loin.
 Le travail de curation de Robin Masur en vaut la peine.  
 Merci Robin!
 
-Un webmaster m’a contacté à la suite de [theologique.ch lance sa chaîne WhatsApp](/blog/chaine-whatsapp/).
+Un webmaster m’a contacté à la suite de [theologique.ch lance sa chaîne WhatsApp](/chaine-whatsapp/).
 Il était intéressé par la mise en page de la FAQ (foire aux questions) du bas de page.
 Nous avons échangé; je lui ai expliqué le fonctionnement du bazar.
 Si je peux inspirer de bonnes pratiques, je suis ravi.

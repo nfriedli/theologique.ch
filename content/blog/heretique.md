@@ -35,4 +35,4 @@ J’aimerais garder ce rôle, même si les institutions ne l’aiment pas.
 Parce que je pense que c’est le bon pour elle.
 
 C’est pourquoi je ne veux pas être conseiller synodal!
-Cf. https://theologique.ch/blog/candidature-conseil-synodal/
+Cf. /candidature-conseil-synodal/

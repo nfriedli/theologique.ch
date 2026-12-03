@@ -120,7 +120,7 @@ Et c’est envisageable si la validation a déjà eu lieu par des liens récipro
 C’est le cas des renvois sur mon profil Mastodon <https://mastodon.social/@frdlch>.
 
 Ensuite, n’étant pas pasteur et ne souhaitant pas recevoir de confidences, je pense que mon identité n’a pas à être très sécurisée.
-Toutefois, j’essaie d’être le plus fiable possible par ma page [/verify](/verify).
+Toutefois, j’essaie d’être le plus fiable possible par ma page [/verify](/verify/).
 
 **Pour les réseaux sociaux, je conseille de tout renvoyer à une page précise de son site ou à sa page d’institution.**
 Si on n’a pas encore de site, je conseille d’acheter un nom de domaine chez Infomaniak et d’y mettre une seule page de liens vers toutes ses présences web reconnues.

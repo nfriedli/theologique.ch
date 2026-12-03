@@ -11,7 +11,7 @@ En Suisse, il existe des directives anticipées (dispositions de fin de vie) et 
 C’est très bien.
 Mais en pratique, c’est parfois compliqué.
 
-Mes billets [Slash pages](/blog/slash-pages/) et [L’Année de la pensée magique](/blog/annee-pensee-magique-didion/), par association d’idées, m’incitent à rédiger cette page.
+Mes billets [Slash pages](/slash-pages/) et [L’Année de la pensée magique](/annee-pensee-magique-didion/), par association d’idées, m’incitent à rédiger cette page.
 Elle est une *slash page* accessible par `/death`.
 
 ## Validité de cette page
@@ -39,7 +39,7 @@ Si ce n’est pas aux yeux de la loi, au moins à ceux de mes proches.**
 Comme cette page ne vaut rien légalement, autant être plus court que le [document de la FMH](https://www.fmh.ch/fr/prestations/droit/directives-anticipees.cfm) (Fédération des médecins suisses).
 
 Je suis Nicolas Friedli.
-Il y a des infos de base sur ma page de contact, sur mon site [nicolasfriedli.ch](https://nicolasfriedli.ch/) et quelques compléments sur [/verify](/verify).
+Il y a des infos de base sur ma page de contact, sur mon site [nicolasfriedli.ch](https://nicolasfriedli.ch/) et quelques compléments sur [/verify](/verify/).
 
 Ma femme [Diane Friedli](https://dianefriedli.ch/contact/) est ma représentante thérapeutique; elle le sait.
 Ensuite, mes enfants, dont mon fils majeur au moment de la publication de cette page.
@@ -155,10 +155,10 @@ Comme déjà dit, je porte ma carte de donneur d’organes.
 ## Bonus
 
 Le porte-monnaie (ou le porte-cartes ou le portefeuille) sont les endroits de toute évidence «visités» en premier par les équipes médicales.
-Si j’y mettais une mention de mes directives anticipées, je le ferais par un QR code avec ma signature (et le lien visible `https://theologique.ch/death`):
+Si j’y mettais une mention de mes directives anticipées, je le ferais par un QR code avec ma signature (et le lien visible `https://theologique.ch/death/`):
 
 {{< qr
-    text="https://theologique.ch/death"
+    text="https://theologique.ch/death/"
     scale=8
     targetDir="/images/"
     alt="Directives anticipées de Nicolas Friedli"

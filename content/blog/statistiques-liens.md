@@ -16,11 +16,11 @@ En bonus, je publie de nouveau un flux RSS complet.
 
 Sur theologique.ch, j’utilise des statistiques fournies par Plausible.
 C’est un système léger et respectueux.
-Je donne les liens utiles dans [Vie privée & confidentialité des données](/privacy).
+Je donne les liens utiles dans [Vie privée & confidentialité des données](/privacy/).
 
 Le nombre de visites m’importe peu.
 Je laisse l’obsession (sélective) du succès aux journalistes et à un certain monde ecclésial.
-J’en parle dans [Du «succès» sur le web (et ailleurs)](/blog/succes/).
+J’en parle dans [Du «succès» sur le web (et ailleurs)](/succes/).
 Ce qui m’intéresse, c’est:
 
 - le temps passé sur une page
@@ -30,7 +30,7 @@ Ce qui m’intéresse, c’est:
 
 Mais, surtout, je continue à penser que les liens et le contenu sont l’essence du web.
 «Faire du lien» est fondamental.
-J’en parle dans [Construire des réseaux de confiance](/blog/reseau-confiance/).
+J’en parle dans [Construire des réseaux de confiance](/reseau-confiance/).
 
 Je souhaite savoir quels liens sortants sont visités par les internautes.
 Pour me faire une idée de leur pertinence dans leur contexte.
