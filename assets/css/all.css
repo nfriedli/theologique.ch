@@ -1,5 +1,5 @@
 body {
-    font-family: "Roboto", "Inter", system-ui, sans-serif;
+    font-family: "Roboto", "Geist", "Inter", system-ui, sans-serif;
     font-variant-numeric: oldstyle-nums proportional-nums;
 }
 
@@ -9,7 +9,7 @@ a {
 
 code,
 time {
-    font-family: "JetBrains Mono", "Roboto Mono", ui-monospace, "Cascadia Mono", "Cascadia Code", "Consolas", monospace;
+    font-family:  "JetBrains Mono", "Geist Mono", "Roboto Mono", ui-monospace, "Cascadia Mono", "Cascadia Code", "Consolas", monospace;
 }
 
 code, 

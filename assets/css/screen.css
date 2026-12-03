@@ -254,6 +254,6 @@ table {
 
 th,
 td {
-    border: .15em solid var(--txt2);
+    border: .15em solid var(--medium);
     padding: .2rem 1rem;
 }
