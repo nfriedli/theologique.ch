@@ -52,10 +52,10 @@ Quelqu’un...
 La [chaîne WhatsApp](/chaine-whatsapp/) a fait long feu.
 C’était prévisible, mais j’ai écrit ce billet pour suggérer à d’autres d’utiliser la chose.
 La [chaîne Avent Autrement](/chaine-whatsapp/) et ses 400+ abonné·e·s montre que c’est une bonne piste.
-Et, pour info, Laure Devaux Allisson a lancé [Laure, etc.](https://whatsapp.com/channel/0029Vb8FmBz4CrfmstbLDY15) que je souhaiterais plus visible sur son site.
+Et, pour info, Laure Devaux Allisson a lancé [Laure, etc.](https://whatsapp.com/channel/0029Vb8FmBz4CrfmstbLDY15), que je souhaiterais plus visible sur son site.
 
-En passant, je signale que j’ai surtout arrêté la chaîne de theologique.ch parce qu’elle m’imposait de voir un nombre de vues.
-Je ne veux pas cela!
+Pour être franc, j’ai surtout arrêté la chaîne de theologique.ch parce qu’elle m’imposait de voir des statistiques.
+Je ne veux pas savoir combien de vues a fait quel statut!
 Je ne veux pas être influencé, quoi que j’en dise, par le succès ou l’échec de certaines publications.
 
 Donc, si je faisais quelque chose pour discuter, ce serait:
