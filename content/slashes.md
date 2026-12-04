@@ -20,7 +20,7 @@ La page /slashes propose une liste de toutes les [slash pages](/blog/slash-pages
 Les pages redirigées sont des contenus de blog accessibles en tant que *slash pages*.
 
 Ma page [/now/](/now/) explique pourquoi je la trouve inutile sur certains types de sites.
-C'est une page redirigée.
+C’est une page redirigée.
 
-Pour des raisons techniques, j'écris les pages avec la forme `/page/` plutôt que `/page`.
+Pour des raisons techniques, j’écris les pages avec la forme `/page/` plutôt que `/page`.
 Mais elles sont toutes accessibles avec ou sans le slash (`/`) final.
