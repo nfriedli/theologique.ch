@@ -48,12 +48,14 @@ menus:
       weight: 10
     - pageRef: /blog/
       weight: 20
-    - pageRef: /about/
-      weight: 30
     - pageRef: /search/
+      weight: 30
+    - pageRef: /about/
       weight: 40
-    - pageRef: /contact/
+    - pageRef: /slashes
       weight: 50
+    - pageRef: /contact/
+      weight: 60
 
 minify:
   minifyOutput: true
