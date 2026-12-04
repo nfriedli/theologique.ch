@@ -4,6 +4,7 @@ description: Gérer ses sources préférées sur Google permet de personnaliser 
 date: 2026-11-10
 images:
 - https://cdn.pixabay.com/photo/2018/05/18/22/33/fountain-3412242_1280.jpg
+aliases: ["/sources-preferees/"]
 ---
 
 **Vous lisez souvent theologique.ch?

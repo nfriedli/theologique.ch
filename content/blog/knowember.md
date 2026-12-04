@@ -2,6 +2,7 @@
 title: Knowember 2026 & le web protestant réformé indépendant
 description: Knowember est une initiative pour mieux se connaître entre blogueuses et blogueurs. Mais le web protestant réformé romand ne semble plus adapté à ce genre de proposition.
 date: 2026-11-30
+aliases: ["/knowember/"]
 ---
 
 Nous sommes le 30 novembre.

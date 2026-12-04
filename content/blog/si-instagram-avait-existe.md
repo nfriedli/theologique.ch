@@ -2,6 +2,7 @@
 title: Si Instagram avait existé
 description: Réflexions sur une publication Instagram consacrée aux profils de Martin Luther, Jean Calvin, Marie Dentière et Ulrich Zwingli. Et sur les limites de cet outil pour vulgariser.
 date: 2026-11-27
+aliases: ["/si-instagram-avait-existe/"]
 ---
 
 À quoi pourraient ressembler les profils Instagram de Martin Luther, Jean Calvin, Marie Dentière et Ulrich Zwingli?

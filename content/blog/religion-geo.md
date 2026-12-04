@@ -4,6 +4,7 @@ description: 70 millions de recherches sur la religion et la foi dans ChatGPT. 
 date: 2026-11-19
 images: 
 - https://cdn.pixabay.com/photo/2021/01/02/12/46/rose-5881469_1280.jpg
+aliases: ["/religion-geo/"]
 ---
 
 Un rapport sur l’utilisation des IA (intelligences artificielles) fait parler de lui actuellement.

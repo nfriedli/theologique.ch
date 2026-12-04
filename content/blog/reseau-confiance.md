@@ -4,6 +4,7 @@ description: L’usurpation d’identité et les faux profils sont toujours plus
 date: 2026-11-09
 images:
 - https://cdn.pixabay.com/photo/2016/08/10/16/18/fishing-net-1583687_1280.jpg
+aliases: ["/reseau-confiance/"]
 ---
 
 Diane et moi avons déjà reçu à nos adresses `gmail.com` des messages qui ne nous étaient pas destinés.

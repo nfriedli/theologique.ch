@@ -3,6 +3,7 @@ title: Bloguer un calendrier de l’Avent?
 description: Un calendrier de l’Avent personnel sur un blog est une belle source de motivation, à condition de trouver un système pour tenir dans la durée.
 date: 2026-11-29
 lastMod: 2026-12-01
+aliases: ["/blog-calendrier-avent/"]
 ---
 
 Décembre, c’est le mois de l’Avent.

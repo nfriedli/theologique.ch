@@ -4,6 +4,7 @@ description: L’Atelier Œcuménique de Théologie de Genève est excellent mai
 date: 2026-11-23
 images: 
 - https://cdn.pixabay.com/photo/2023/08/12/22/18/calvin-college-8186528_1280.jpg
+aliases: ["/aot/"]
 ---
 
 Le [Prix Oecumenica](https://agck.ch/fr/prix-oecumenica/) vient d’être [décerné à l’AOT](https://epg.ch/blog/prix-oecumenica-2026-decerne-aot/) (Atelier Œcuménique de Théologie) de Genève.

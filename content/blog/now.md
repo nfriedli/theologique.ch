@@ -2,9 +2,10 @@
 title: /now (en ce moment)
 description: La page /now est censée présenter ce qui occupe la personne responsable du site en ce moment. Je n’en vois pas l’intérêt sur ce blog.
 date: 2026-11-26
+aliases: ["/now/"]
 ---
 
-La page `/now` est une [slash page](/slash-pages/) qui présente ce sur quoi la personne responsable du site est focalisée actuellement.
+La page `/now` est une [slash page](/blog/slash-pages/) qui présente ce sur quoi la personne responsable du site est focalisée actuellement.
 L’idée paraît intéressante; elle est développée sur le site [nownownow.com](https://nownownow.com/about).
 Avec ce joli résumé:
 

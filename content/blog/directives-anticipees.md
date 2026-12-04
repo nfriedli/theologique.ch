@@ -4,14 +4,14 @@ description: La manière de donner ses consignes médicales de fin de vie et con
 date: 2026-11-08
 images:
 - https://cdn.pixabay.com/photo/2020/07/07/10/38/anesthesia-device-5380074_1280.jpg
-aliases: ["/death"]
+aliases: ["/death", "/directives-anticipees/"]
 ---
 
 En Suisse, il existe des directives anticipées (dispositions de fin de vie) et le consentement explicite au don d’organes.
 C’est très bien.
 Mais en pratique, c’est parfois compliqué.
 
-Mes billets [Slash pages](/slash-pages/) et [L’Année de la pensée magique](/annee-pensee-magique-didion/), par association d’idées, m’incitent à rédiger cette page.
+Mes billets [Slash pages](/blog/slash-pages/) et [L’Année de la pensée magique](/blog/annee-pensee-magique-didion/), par association d’idées, m’incitent à rédiger cette page.
 Elle est une *slash page* accessible par `/death`.
 
 ## Validité de cette page

@@ -2,6 +2,7 @@
 title: Trouver des refuges et des lieux de conversation
 description: Plonger dans le dark social et créer des petits groupes de confiance où la discussion de qualité est encore possible. 
 date: 2026-12-03
+aliases: ["/dark-social/"]
 ---
 
 Je lis toujours les publications de Joan Westenberg.
@@ -49,9 +50,9 @@ Quelqu’un...
 
 ## Création d’un groupe theologique.ch?
 
-La [chaîne WhatsApp](/chaine-whatsapp/) a fait long feu.
+La [chaîne WhatsApp](/blog/chaine-whatsapp/) a fait long feu.
 C’était prévisible, mais j’ai écrit ce billet pour suggérer à d’autres d’utiliser la chose.
-La [chaîne Avent Autrement](/chaine-whatsapp/) et ses 400+ abonné·e·s montre que c’est une bonne piste.
+La [chaîne Avent Autrement](/blog/chaine-whatsapp/) et ses 400+ abonné·e·s montre que c’est une bonne piste.
 Et, pour info, Laure Devaux Allisson a lancé [Laure, etc.](https://whatsapp.com/channel/0029Vb8FmBz4CrfmstbLDY15), que je souhaiterais plus visible sur son site.
 
 Pour être franc, j’ai surtout arrêté la chaîne de theologique.ch parce qu’elle m’imposait de voir des statistiques.

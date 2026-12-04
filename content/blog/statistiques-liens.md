@@ -5,6 +5,7 @@ date: 2026-11-14
 lastMod: 2026-11-19
 images: 
 - https://cdn.pixabay.com/photo/2016/06/03/13/57/digital-marketing-1433427_1280.jpg
+aliases: ["/statistiques-liens/"]
 ---
 
 **Après quelques jours de tests, je renonce complètement aux statistiques.**
@@ -20,7 +21,7 @@ Je donne les liens utiles dans [Vie privée & confidentialité des données](/pr
 
 Le nombre de visites m’importe peu.
 Je laisse l’obsession (sélective) du succès aux journalistes et à un certain monde ecclésial.
-J’en parle dans [Du «succès» sur le web (et ailleurs)](/succes/).
+J’en parle dans [Du «succès» sur le web (et ailleurs)](/blog/succes/).
 Ce qui m’intéresse, c’est:
 
 - le temps passé sur une page
@@ -30,7 +31,7 @@ Ce qui m’intéresse, c’est:
 
 Mais, surtout, je continue à penser que les liens et le contenu sont l’essence du web.
 «Faire du lien» est fondamental.
-J’en parle dans [Construire des réseaux de confiance](/reseau-confiance/).
+J’en parle dans [Construire des réseaux de confiance](/blog/reseau-confiance/).
 
 Je souhaite savoir quels liens sortants sont visités par les internautes.
 Pour me faire une idée de leur pertinence dans leur contexte.

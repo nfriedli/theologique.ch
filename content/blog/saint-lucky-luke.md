@@ -4,6 +4,7 @@ description: Cet album de Lucky Luke est une succession de gags. Mais il n’y a
 date: 2026-11-24
 images: 
 - https://cdn.pixabay.com/photo/2020/08/13/13/54/revolver-5485277_1280.jpg
+aliases: ["/saint-lucky-luke/"]
 ---
 
 J’ai lu *Saint Lucky Luke* par Achdé et Jul.

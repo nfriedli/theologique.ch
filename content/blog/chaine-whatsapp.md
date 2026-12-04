@@ -3,12 +3,13 @@ title: theologique.ch lance sa chaîne WhatsApp
 description: WhatsApp n’est pas la solution idéale. C’est une piste pour diffuser ses contenus. L’occasion d’effectuer des tests réels. Mais préférez toujours les flux RSS!
 date: 2026-10-29
 lastMod: 2026-11-03
+aliases: ["/chaine-whatsapp/"]
 ---
 
-Comme mon idée est de publier [100 billets en 1 année](/100daystooffload/) sur theologique.ch, un système qui annonce les nouvelles mises en ligne pourrait être une bonne idée.
+Comme mon idée est de publier [100 billets en 1 année](/blog/100daystooffload/) sur theologique.ch, un système qui annonce les nouvelles mises en ligne pourrait être une bonne idée.
 
 **La chaîne WhatsApp theologique.ch n’existe plus mais la FAQ (foire aux questions) reste utile.**
-La réflexion se poursuit avec [Trouver des refuges et des lieux de conversation](/dark-social/).
+La réflexion se poursuit avec [Trouver des refuges et des lieux de conversation](/blog/dark-social/).
 
 ## Pour vous abonner à la chaîne
 

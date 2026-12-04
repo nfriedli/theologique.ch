@@ -2,6 +2,7 @@
 title: Accessibilité 2026
 description: L’accessibilité (A11Y) n’est pas toujours à la fête sur les sites protestants réformés de Suisse romande. Voici les résultats des tests.
 date: 2026-12-01
+aliases: ["/accessibilite-2026/"]
 ---
 
 L’[ADIS](https://www.adis.ch/) (Alliance inclusion numérique suisse) vient de sortir son enquête 2026 sur l’accessibilité numérique (A11Y).

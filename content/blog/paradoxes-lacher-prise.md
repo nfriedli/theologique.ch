@@ -4,6 +4,7 @@ description: Plus envie de travailler dans le monde du web, plus envie de m’im
 date: 2026-11-04
 images: 
 - https://cdn.pixabay.com/photo/2016/01/13/22/48/pottery-1139047_1280.jpg
+aliases: ["/paradoxes-lacher-prise/"]
 ---
 
 Au moment d’écrire ce billet, je ne sais ni si j’ai envie de continuer dans le domaine du web, ni si je souhaite m’impliquer encore dans le monde des Églises protestantes.
@@ -72,7 +73,7 @@ Je ne sais pas ce qu’est la «vraie théologie».
 Mais je sais que c’est quelque chose de meilleur que ce que je suis capable de produire.
 
 Je lis les blogs d’[Elio Jaillet](https://eliojaillet.ch/) ou [Jérôme Grandet](https://jeromeg.ch/).
-Je suis d’autres [blogs incontournables](/blogroll/).
+Je suis d’autres [blogs incontournables](/blog/blogs-incontournables/).
 Mon problème, c’est que je sais lire.
 C’est pourquoi j’ai encore moins envie de publier.
 Fausse modestie?
@@ -101,7 +102,7 @@ J’en suis usé.
 
 *Le* paradoxe de toute cette histoire, c’est que je publie sur le web, avec quelques considérations théologiques.
 
-En écrivant [100 publications en 365 jours](/100daystooffload/), je me suis donné une énième dernière chance.
+En écrivant [100 publications en 365 jours](/blog/100daystooffload/), je me suis donné une énième dernière chance.
 `#100DaysToOffload` est au fond un formidable exercice de lâcher-prise.
 
 Mettre en ligne des brouillons, des bafouilles, des réflexions en cours, des billets imparfaits, de la théologie du *Café du Commerce*, etc., c’est libératoire.

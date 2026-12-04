@@ -4,6 +4,7 @@ description:  Je suis un simple employé de l’EREN. Je ne suis pas candidat au
 date: 2026-11-17
 images: 
 - https://cdn.pixabay.com/photo/2017/10/01/13/27/whitby-abbey-2805489_1280.jpg
+aliases: ["/candidature-conseil-synodal/"]
 ---
 
 Je n’ai jamais envisagé une candidature au Conseil synodal de l’EREN (exécutif de l’Église réformée évangélique du canton de Neuchâtel).

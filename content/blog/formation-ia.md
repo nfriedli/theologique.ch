@@ -4,6 +4,7 @@ description: Les demandes de formation aux intelligences artificielles sont réc
 date: 2026-11-11
 images: 
 - https://cdn.pixabay.com/photo/2015/01/12/11/44/board-597238_1280.jpg
+aliases: ["/formation-ia/"]
 ---
 
 Dans le monde ecclésial, j’entends souvent qu’il faudrait des formations aux IA (intelligences artificielles).
@@ -78,4 +79,4 @@ Pour s’entendre dire, encore, toujours: «Mais nous avons besoin de formations
 
 Ce serait au moins une belle occasion d’interdire les lamentables images générées par IA.
 Vous savez, celles qui repoussent les personnes qu’elles espèrent séduire.
-J’en ai déjà parlé dans [Bismillah, c’est de l’IA!](/bismillah-ia/).
+J’en ai déjà parlé dans [Bismillah, c’est de l’IA!](/blog/bismillah-ia/).

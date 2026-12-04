@@ -4,6 +4,7 @@ description: La narration doit être suffisante, pas besoin de m’expliquer ce 
 date: 2026-11-20
 images: 
 - https://cdn.pixabay.com/photo/2014/10/27/19/18/baby-shoes-505471_1280.jpg
+aliases: ["/explications/"]
 ---
 
 Il y a quelques jours, j’ai récupéré un exemplaire de *La Chasse* de Bernard Minier.

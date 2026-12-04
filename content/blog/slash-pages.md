@@ -2,7 +2,7 @@
 title: Slash pages (informations utiles)
 description: Des contenus spécifiques avec des adresses simples permettent de gagner en crédibilité et en fiabilité. C’est au service des internautes, des moteurs de recherche et des IA. Et c’est plus important que jamais.
 date: 2026-11-05
-aliases: ["/slashes/"]
+aliases: ["/slashes/", "/slash-pages/"]
 images: 
 - https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg
 ---

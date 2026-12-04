@@ -2,6 +2,7 @@
 title: Bismillah, c’est de l’IA!
 description: Des organisations produisent des contenus visuels par intelligence artificielle. Sans comprendre celles et ceux à qui elles espèrent s’adresser. Elles se ridiculisent et coupent les ponts. C’est les ténèbres.
 date: 2026-10-27
+aliases: ["/bismillah-ia/"]
 ---
 
 Cet automne, durant les manifestations lycéennes en France, il était difficile d’échapper à l’expression «Bismillah, c’est les ténèbres».

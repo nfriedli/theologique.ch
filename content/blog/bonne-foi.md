@@ -2,6 +2,7 @@
 title: Démontrer sa bonne foi
 description: Réflexions inspirées par l’actualité sur le besoin d’exprimer sa bonne foi. Captures d’écran peu fiables, suivi dans GitHub, utilisation de la Wayback Machine. Quelques conseils à l’heure des LLM.
 date: 2026-11-02
+aliases: ["/bonne-foi/"]
 ---
 
 Démontrer sa bonne foi en produisant un document n’a rien de nouveau.

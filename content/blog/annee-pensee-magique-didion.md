@@ -4,6 +4,7 @@ description: Un excellent livre sur le deuil. Plutôt qu’une recension classiq
 date: 2026-11-07
 images:
 - https://cdn.pixabay.com/photo/2013/03/02/05/02/death-valley-89261_1280.jpg
+aliases: ["/annee-pensee-magique-didion/"]
 ---
 
 En terminant *L’Année de la pensée magique* de Joan Didion, il m’a semblé évident qu’il avait une place sur theologique.ch.

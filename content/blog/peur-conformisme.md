@@ -2,6 +2,7 @@
 title: La peur et le conformisme ont changé de camp
 description: Les individus avaient peur de rater une information, c’est le syndrome FOMO. Aujourd’hui, les diffuseurs ont peur de ne plus être vus. C’est la panique.
 date: 2026-11-28
+aliases: ["/peur-conformisme/"]
 ---
 
 Vous avez probablement entendu parler du [Syndrome FOMO](https://fr.wikipedia.org/wiki/Syndrome_FOMO).

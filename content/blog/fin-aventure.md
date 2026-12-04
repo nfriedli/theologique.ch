@@ -2,9 +2,10 @@
 title: Fin de l’aventure (ou pas)
 description: Ce site est né le 14 mai 2009. Il est mort le 25 novembre 2026 dans l’indifférence générale. Dans l’espérance de sa résurrection.
 date: 2026-11-25
+aliases: ["/fin-aventure/"]
 ---
 
-Ce site est né le 14 mai 2009. 
+Ce site est né le 14 mai 2009.
 
 Il est mort le 25 novembre 2026 dans l’indifférence générale.
 Dans l’espérance de sa résurrection.
@@ -37,7 +38,7 @@ Heureusement, il reste [James Woody](https://espritdeliberte.leswoody.net/) et [
 
 ## *100 Days To Offload* est caduc
 
-J’abandonne ici le défi [#100DaysToOffload](/100daystooffload/) qui consiste à publier 100 billets en 1 an.
+J’abandonne ici le défi [#100DaysToOffload](/blog/100daystooffload/) qui consiste à publier 100 billets en 1 an.
 J’espérais qu’il motive d’autres personnes.
 Quel idiot je suis.
 
