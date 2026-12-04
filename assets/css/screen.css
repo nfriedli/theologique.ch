@@ -74,6 +74,7 @@ a {
     text-decoration-color: var(--medium);
     text-decoration-thickness: .15em;
     text-underline-offset: .15em;
+    text-decoration-skip-ink: none;
 }
 
 :is(a, summary):focus-visible {

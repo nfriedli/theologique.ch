@@ -48,11 +48,11 @@ menus:
       weight: 10
     - pageRef: /blog/
       weight: 20
-    - pageRef: /search/
+    - pageRef: /rss-club/
       weight: 30
-    - pageRef: /about/
-      weight: 40
     - pageRef: /slashes
+      weight: 40
+    - pageRef: /search/
       weight: 50
     - pageRef: /contact/
       weight: 60

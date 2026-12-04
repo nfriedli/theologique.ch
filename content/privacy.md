@@ -2,7 +2,7 @@
 title: Vie privée & confidentialité des données
 description: Le respect de votre vie privée est total. Ce n’est pas du baratin, mais la réalité. Point final.
 date: 2026-10-31
-lastMod: 2026-11-19
+lastMod: 2026-12-04
 ---
 
 Le respect de votre vie privée est total.  
@@ -11,9 +11,7 @@ Point final.
 
 ## Statistiques
 
-theologique.ch n’utilise pas de statistiques (sinon les *logs* du serveur mentionnés ci-dessous).
-
-Je me réserve le droit d’activer des statistiques éthiques fournies par [Plausible](https://plausible.io/) sans préavis.
+theologique.ch utilise des statistiques éthiques fournies par [Plausible](https://plausible.io/).
 Ce service est respectueux de votre vie privée:
 
 - [Privacy policy](https://plausible.io/privacy)
@@ -30,7 +28,7 @@ Le moyen privilégié pour s’abonner à theologique.ch est l’utilisation ano
 
 ## Services tiers
 
-theologique.ch n’utilise pas de services tiers:
+theologique.ch n’utilise pas de services tiers (à l'exception des statistiques):
 
 - lecteurs vidéo
 - lecteurs de podcasts
