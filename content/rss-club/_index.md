@@ -12,7 +12,6 @@ C’est bizarre, mais c’est ainsi.
 
 **Merci de jouer le jeu et de ne pas partager les pages du club!**
 Même si vous les trouvez par un moteur de recherche.
-Je ne souhaite pas avoir à les bannir de cette rubrique.
 
 Vous avez le choix de suivre:
 

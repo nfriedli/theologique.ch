@@ -1,6 +1,6 @@
 ---
 title: Lancement du RSS Club theologique.ch
-description: Le RSS Club démarre aujourd'hui. Je souhaite un moyen de m'adresser directement et uniquement à celles et ceux qui me font l'honneur de leur abonnement.
+description: Le RSS Club démarre aujourd’hui. Je souhaite un moyen de m’adresser directement et uniquement à celles et ceux qui me font l’honneur de leur abonnement.
 date: 2026-12-04
 ---
 

@@ -28,7 +28,7 @@ Le moyen privilégié pour s’abonner à theologique.ch est l’utilisation ano
 
 ## Services tiers
 
-theologique.ch n’utilise pas de services tiers (à l'exception des statistiques):
+theologique.ch n’utilise pas de services tiers (à l’exception des statistiques):
 
 - lecteurs vidéo
 - lecteurs de podcasts
