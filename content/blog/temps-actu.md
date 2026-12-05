@@ -45,11 +45,11 @@ En conséquence, il n’est pas à même de réfléchir (il ingurgite) et moins 
 
 ## Neil Postman & Paul Watzlawick
 
-D’autre part, je pense qu’il faut mettre en lien l’article de Ploum avec le passage sur l’«actu du jour» dans *Se distraire à en mourir* de Neil Postman.
+D’autre part, je pense qu’il faut mettre en lien l’article de Ploum avec le passage sur l’«actu du jour» dans *Se distraire à en mourir* de [Neil Postman](https://fr.wikipedia.org/wiki/Neil_Postman).
 Il nous explique que les nouvelles technologies comme le télégraphe (!) ont créé l’idée de *news of the day*.
 
 À partir du moment où la distance (physique et temporelle) a été abolie, nous avons reçu des nouvelles qui ne nous concernaient pas du tout.
-Un meurtre quelconque en Californie n’a aucun impact sur la réalité de la personne de New-York qui l’apprend.
+Un meurtre quelconque en Californie n’a aucun impact sur la réalité de la personne de New York qui l’apprend.
 Et cette personne qui l’apprend ne peut simplement rien faire de cette information.
 
 Avec la télévision, cela s’est amplifié, avec les tics de langage.
