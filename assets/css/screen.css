@@ -5,7 +5,7 @@
     --bg2: #DDD;
     --medium: #888;
     --txt: #000;
-    --txt2: #444;
+    --txt2: #222;
 
     --alert: #B22;
 }
@@ -102,6 +102,7 @@ h1,
 h2,
 h3,
 h4 {
+    color: var(--txt2);
     line-height: 1.2;
     margin-block-start: 2rem;
     margin-block-end: 1rem;
@@ -199,7 +200,7 @@ code {
 
 pre {
     border-radius: .2rem;
-    border: .15rem solid var(--txt2);
+    border: .15rem solid var(--medium);
     overflow-x: auto;
     padding: .5rem 1rem;
 }
@@ -219,7 +220,7 @@ form {
 input {
     background: var(--bg);
     color: var(--txt);
-    border: .15rem solid var(--txt2);
+    border: .15rem solid var(--medium);
     font-family: inherit;
     font-size: 1.5rem;
     padding: .5rem;
