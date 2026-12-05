@@ -9,6 +9,8 @@ images:
 Je suis le blogueur Ploum (Lionel Dricot) depuis très longtemps.
 Ce fut une agréable surprise de le voir relayé il y a quelques semaines dans les [liens du CIDOC](https://cidoc.ch/component/acym/archive/178-liens-reperes-durant-la-semaine-du-16-novembre?tmpl=component) (Centre pour l’information et la documentation chrétiennes).
 
+## Ploum
+
 L’article cité était [À la recherche de notre temps perdu](https://ploum.net/2026-11-16-temps_perdu.html).
 Robin Masur résumait et contextualisait l’article ainsi:
 
@@ -19,6 +21,8 @@ Que l’on en retienne quelque chose.
 Que cela crée un changement.
 
 Quand j’avais lu l’article de Ploum, j’avais immédiatement pensé à 2 références.
+
+## Blogs & réseaux sociaux
 
 D’une part l’article [Writing for longevity versus reach](https://dri.es/writing-for-longevity-versus-reach) de Dries Buytaert.
 Il rappelle que les billets de blog ont une durée et une valeur dans le temps.
@@ -38,6 +42,8 @@ Donc incapable de susciter quoi que ce soit.
 
 De toute façon, notre cerveau en «mode réseaux sociaux» n’est pas capable d’enregistrer quelque chose.
 En conséquence, il n’est pas à même de réfléchir (il ingurgite) et moins encore de «métaboliser» un changement.
+
+## Neil Postman & Paul Watzlawick
 
 D’autre part, je pense qu’il faut mettre en lien l’article de Ploum avec le passage sur l’«actu du jour» dans *Se distraire à en mourir* de Neil Postman.
 Il nous explique que les nouvelles technologies comme le télégraphe (!) ont créé l’idée de *news of the day*.
@@ -59,7 +65,12 @@ C’est encore et toujours du temps volé; du divertissement, rien d’autre.
 Pour sortir de l’impasse, il vaudrait la peine de relire [Paul Watzlawick sur la communication](https://lauredevaux.ch/une-histoire-de-communication/).
 Puis de relire [Paul Watzlawick sur le changement](https://dianefriedli.ch/raconter-une-histoire/).
 
-À moins que le protestantisme et ses Églises aient abandonné l’idée même du changement.
-Sont-elles au clair sur ce sujet?
+À moins que le protestantisme et ses Églises n’aient abandonné l’idée même du changement.
+Les Églises sont-elles au clair sur ce sujet?
 Vraiment au clair?
-Dans ce cas, il faut le dire, que je ne perde pas mon temps.
+Si elles ont abdiqué l’espérance, ce n’est pas grave.
+Il suffit de l’avouer pour que je ne perde plus mon temps.
+
+---
+
+Pour poursuivre votre réflexion, je vous invite à lire [Mourir de peur de disparaître](https://jeromeg.ch/2026/11/29/mourir-de-peur-de-disparaitre/) par Jérôme Grandet.
