@@ -36,7 +36,7 @@ Mieux vaut de la dopamine tout de suite qu’un contenu qui dure.
 
 Heureusement, il reste [James Woody](https://espritdeliberte.leswoody.net/) et [Diane Friedli](https://dianefriedli.ch/).
 
-## *100 Days To Offload* est caduc
+## 100 Days To Offload est caduc
 
 J’abandonne ici le défi [#100DaysToOffload](/blog/100daystooffload/) qui consiste à publier 100 billets en 1 an.
 J’espérais qu’il motive d’autres personnes.

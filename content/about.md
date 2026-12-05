@@ -59,7 +59,7 @@ J’ai proposé ces formations et ateliers à:
 
 J’interviens régulièrement en tant que [consultant web indépendant](https://nicolasfriedli.ch/) pour des questions d’architecture d’information, de référencement (SEO), de performance et d’accessibilité (A11Y).
 
-## À titre bénévole (*side projects*)
+## À titre bénévole (side projects)
 
 theologique.ch a existé avant sa version actuelle.
 Durant la crise sanitaire Covid-19, il proposait par exemple une documentation pour améliorer son site paroissial ou lancer son blog personnel.

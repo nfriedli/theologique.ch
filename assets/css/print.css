@@ -9,7 +9,8 @@ body {
 }
 
 header:not(main header),
-footer {
+footer,
+aside.toc {
     display: none;
 }
 
