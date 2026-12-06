@@ -1,9 +1,9 @@
 ---
-title: Proclamation de l'Évangile et changement
+title: Proclamation de l’Évangile et changement
 description: 
 date: 2026-12-06
 images: 
-- 
+- y
 draft: true
 ---
 
@@ -19,7 +19,7 @@ Point A à point B
 
 ## Changement en institution
 
-Ce que ce billet n'est pas!
+Ce que ce billet n’est pas!
 
 ## Proclamation en Église
 
