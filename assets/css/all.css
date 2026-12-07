@@ -2,41 +2,7 @@ body {
     font-family: "Roboto", ui-sans-serif, "Inter", system-ui, sans-serif;
 }
 
-h1,
-h2,
-h3,
-h4 {
-    font-family: "Roboto Slab", "Roboto", ui-sans-serif, "Inter", system-ui, sans-serif;
-}
-
 code,
 time {
     font-family: "Roboto Mono", "JetBrains Mono", ui-monospace, "Cascadia Mono", "Cascadia Code", "Consolas", monospace;
 }
-
-@font-face {
-    font-family: "Roboto Slab";
-    font-style: normal;
-    font-weight: 100 900;
-    font-display: optional;
-    src: url(/fonts/BngMUXZYTXPIvIBgJJSb6ufN5qU.woff2) format("woff2");
-}
-
-/*
-@font-face {
-    font-family: "Literata";
-    font-style: normal;
-    font-weight: 200 900;
-    font-display: swap;
-    src: url(/fonts/literata.woff2) format("woff2");
-}
-
-@font-face {
-    font-family: "Literata";
-    font-style: italic;
-    font-weight: 200 900;
-    font-display: swap;
-    src: url(/fonts/literata-italic.woff2) format("woff2");
-} 
-    */
-
