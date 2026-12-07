@@ -1,21 +1,22 @@
 :root {
     color-scheme: light dark;
 
-    --bg: #FFF;
-    --bg2: #DDD;
-    --medium: #888;
-    --txt: #000;
-    --txt2: #222;
+    --bg: #FAF8F5;
+    --bg2: #E6E3DD;
+    --medium: #75726C;
+    --txt: #141312;
+    --txt2: #4A453E;
 
     --alert: #B22;
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --bg: #000;
-        --bg2: #222;
-        --txt: #FFF;
-        --txt2: #CCC;
+        --bg: #11100F;
+        --bg2: #23211F;
+        --medium: #8D8984;
+        --txt: #F4F1EC;
+        --txt2: #D8D4CE;
 
         --alert: #FD0;
     }
@@ -103,7 +104,7 @@ h2,
 h3,
 h4 {
     color: var(--txt2);
-    line-height: 1.2;
+    line-height: 1.1;
     margin-block-start: 2rem;
     margin-block-end: 1rem;
     text-wrap: balance;
