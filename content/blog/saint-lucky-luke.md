@@ -1,5 +1,5 @@
 ---
-title: Saint Lucky Luke
+title: Un Saint Lucky Luke sans histoire
 description: Cet album de Lucky Luke est une succession de gags. Mais il n’y a tout simplement pas d’histoire. C’est fade, décevant et dispensable.
 date: 2026-11-24
 images: 
