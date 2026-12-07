@@ -12,7 +12,7 @@ Cette page explique de la manière la plus simple possible les 7 repères commu
 ## 5 principes en «seul»
 
 Exprimés à l’époque de la Réforme initiée par Martin Luther, ces 5 principes marquent la rupture avec la religion de l’époque.
-L’affirmation «seul» ou «seule» exprime la rupture avec les principes ou les dogmes (croyances officielles) catholiques.
+L’affirmation «seul» ou «seule» exprime une opposition contre les principes ou les dogmes (croyances officielles) catholiques.
 
 La question qui intéressait la population de l’époque était celle du salut.
 Est-ce que je serai sauvé·e après ma mort?
@@ -84,11 +84,11 @@ Ils font partie de la tradition protestante depuis le 16e siècle, même si les
 
 C’est la réponse à la question: **qui exprime sa foi et son engagement?**
 
-Le sacerdoce universel affirme que toute personne est en droit de faire de la théologie et de l’exprimer.
+Ce principe affirme que toute personne est en droit de faire de la théologie et de l’exprimer.
 
 Il est en lien étroit avec la question des sacrements et du statut des prêtres.
 
-Le sacerdoce universel s’oppose à la séparation stricte entre un clergé sacré et de simples fidèles.
+«Le sacerdoce universel» s’oppose à la séparation stricte entre un clergé sacré et de simples fidèles.
 
 ### L’Église toujours à réformer
 
@@ -98,12 +98,11 @@ Ce principe ne date pas de la Réforme en ces termes, mais il reflète une conce
 
 L’expression en latin *Ecclesia semper reformanda* porte sur la question de la vérité et de la perfection de l’Église.
 
-L’Église toujours à réformer s’oppose à l’idée d’une Église figée ou qui ne se trompe jamais (infaillible).
+«L’Église toujours à réformer» s’oppose à l’idée d’une Église figée ou qui ne se trompe jamais (infaillible).
 
 ## Références utiles
 
-Ces différentes références permettent de voir les convergences et les divergences dans la manière de présenter ces principes.
-Ainsi que leur variation en nombre.
+Ces différentes références permettent de voir les convergences et les divergences dans la manière de présenter ces principes, ainsi que leur variation en nombre.
 
 - [Cinq solas](https://fr.wikipedia.org/wiki/Cinq_solas) sur Wikipédia (avec des liens vers des articles détaillés)
 - [Les grands principes du protestantisme](https://www.editions-olivetan.com/reflexion-et-essais/222-les-grands-principes-du-protestantisme-edition-2011.html) par André Gounelle
@@ -112,4 +111,4 @@ Ainsi que leur variation en nombre.
 - [Principes protestants](https://nimes-eglise-protestante-unie.fr/principes-protestants/) par la paroisse de Nîmes
 - [Les quatre grands principes du protestantisme](https://olivierbauer.wordpress.com/2015/10/26/les-quatre-grands-principes-du-protestantisme/) par Olivier Bauer
 - [Ce que nous croyons](https://www.protestants.org/ce-que-nous-croyons/) par la Fédération protestante de France
-- le compte Instagram [@eloise_pasteure](https://imginn.com/eloise_pasteure/) présente les 5 principes en «seul» en images
+- le compte Instagram [@eloise_pasteure](https://imginn.com/eloise_pasteure/) présente en images les 5 principes en «seul»

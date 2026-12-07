@@ -43,7 +43,7 @@ body {
     color: var(--txt);
     display: flex;
     flex-direction: column;
-    line-height: 1.5;
+    line-height: 1.6;
     gap: 3rem;
     padding: 1rem;
     margin: auto;
