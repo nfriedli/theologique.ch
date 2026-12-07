@@ -26,9 +26,9 @@ C’est la réponse à la question: **comment être sauvé·e?**
 
 Seul Dieu est capable de «sauver les âmes», par son seul choix et sa seule grâce.
 
-L'expression en latin *Sola gratia* porte sur les conditions du salut.
+L’expression en latin *Sola gratia* porte sur les conditions du salut.
 
-La grâce seule s’oppose à l’idée que l’on puisse gagner son salut par ses bonnes actions (les œuvres) ou l’acheter (payer pour des indulgences).
+«La grâce seule» s’oppose à l’idée que l’on puisse gagner son salut par ses bonnes actions (les œuvres) ou l’acheter (payer pour des indulgences).
 
 ### La foi seule
 
@@ -37,9 +37,9 @@ C’est la réponse à la question: **quelle attitude adopter?**
 Le salut vient seulement de Dieu.
 Les croyant·e·s peuvent donc lui faire confiance et mettre leur foi en lui.
 
-L'expression en latin *Sola fide* porte sur l’attitude des croyant·es.
+L’expression en latin *Sola fide* porte sur l’attitude des croyant·es.
 
-La foi seule s’oppose à l’obligation de passer par des rites, des sacrements ou des pratiques religieuses imposées pour être juste devant Dieu.
+«La foi seule» s’oppose à l’obligation de passer par des rites, des sacrements ou des pratiques religieuses imposées pour être juste devant Dieu.
 
 ### À Dieu seul la gloire
 
@@ -49,9 +49,9 @@ Seul Dieu est tout-puissant.
 Aucune action humaine n’a la même valeur que lui.
 C’est donc à lui seul que le culte est rendu.
 
-L'expression en latin *Soli Deo gloria* porte sur le sacré ou le divin.
+L’expression en latin *Soli Deo gloria* porte sur le sacré ou le divin.
 
-À Dieu seul la gloire s’oppose au culte rendu aux saint·e·s, à Marie, aux reliques ou aux institutions humaines.
+«À Dieu seul la gloire» s’oppose au culte rendu aux saint·e·s, à Marie, aux reliques ou aux institutions humaines.
 
 ### Le Christ seul
 
@@ -59,9 +59,9 @@ C’est la réponse à la question: **vers qui se tourner?**
 
 Chaque croyant ou croyante peut s’adresser directement à Jésus-Christ, sans passer par une autre personne.
 
-L'expression en latin *Solus Christus* porte sur la question de la personne à qui s’adresser.
+L’expression en latin *Solus Christus* porte sur la question de la personne à qui s’adresser.
 
-Le Christ seul s’oppose à la nécessité d’un intermédiaire humain (prêtre, pape, saint·e) pour accéder à Dieu ou obtenir le salut.
+«Le Christ seul» s’oppose à la nécessité d’un intermédiaire humain (prêtre, pape, saint·e) pour accéder à Dieu ou obtenir le salut.
 
 ### L’Écriture seule
 
@@ -71,9 +71,9 @@ L’Écriture est l’autorité théologique ultime dans le protestantisme.
 Les textes de la Bible racontent l’histoire de croyant·e·s.
 Il faut toujours les lire et expliquer ce qu’ils veulent dire aujourd’hui.
 
-L'expression en latin *Sola scriptura* porte sur la référence théologique à laquelle se fier.
+L’expression en latin *Sola scriptura* porte sur la référence théologique à laquelle se fier.
 
-L’Écriture seule s’oppose à la mise sur un pied d’égalité de la tradition de l’Église et des décisions du magistère (autorités de l'Église catholique) avec la Bible.
+«L’Écriture seule» s’oppose à la mise sur un pied d’égalité de la tradition de l’Église et des décisions du magistère (autorités de l’Église catholique) avec la Bible.
 
 ## 2 autres principes communs
 
@@ -94,9 +94,9 @@ Le sacerdoce universel s’oppose à la séparation stricte entre un clergé sac
 
 C’est la réponse à la question: **comment évolue l’institution Église?**
 
-Ce principe ne date pas de la Réforme en ces termes, mais il reflète une conception de l'Église (ecclésiologie) qui date de cette époque.
+Ce principe ne date pas de la Réforme en ces termes, mais il reflète une conception de l’Église (ecclésiologie) qui date de cette époque.
 
-L'expression en latin *Ecclesia semper reformanda* porte sur la question de la vérité et de la perfection de l’Église.
+L’expression en latin *Ecclesia semper reformanda* porte sur la question de la vérité et de la perfection de l’Église.
 
 L’Église toujours à réformer s’oppose à l’idée d’une Église figée ou qui ne se trompe jamais (infaillible).
 
