@@ -3,8 +3,11 @@ DefaultLanguage fr
 
 RewriteEngine On
 
+# Blocage des bots sur des trucs WordPress et le php
 # Nettoyage plus rapide (code 410 sur la 404...)
-RewriteRule ^(wp-admin|photos|_media|purgatoire|spip.php|doku.php) /404.html [G,L]
+RewriteRule (?i)(^|/)add-tag(/|$) - [G,L]
+RewriteRule (?i)^(wp-admin|wp-includes|wp-content|photos|_media|purgatoire)(/|$) - [G,L]
+RewriteRule (?i)\.(php|phtml)$ - [G,L]
 
 # Scories de DokuWiki
 RewriteCond %{QUERY_STRING} (^|&)(do=|searchtags=) [NC]
