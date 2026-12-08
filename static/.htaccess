@@ -5,13 +5,12 @@ RewriteEngine On
 
 # Blocage des bots sur des trucs WordPress et le php
 # Nettoyage plus rapide (code 410 sur la 404...)
-RewriteRule (?i)(^|/)add-tag(/|$) - [G,L]
-RewriteRule (?i)^(wp-admin|wp-includes|wp-content|photos|_media|purgatoire)(/|$) - [G,L]
+RewriteRule (?i)^(wp-admin|wp-includes|wp-content|photos|_media|purgatoire|add-tag)(/|$) - [G,L]
 RewriteRule (?i)\.(php|phtml)$ - [G,L]
 
 # Scories de DokuWiki
 RewriteCond %{QUERY_STRING} (^|&)(do=|searchtags=) [NC]
-RewriteRule ^.*$ /404.html [G,L]
+RewriteRule ^ - [G,L]
 
 # Renvoi vers la version https
 RewriteCond %{HTTPS} off [OR]
@@ -19,8 +18,8 @@ RewriteCond %{HTTP_HOST} ^www. [NC]
 RewriteRule (.*) https://theologique.ch/$1 [R=301,L]
 
 # Supression des query strings
-RewriteCond %{QUERY_STRING} .
-RewriteRule ^ %{REQUEST_URI}? [R=301,L]
+# RewriteCond %{QUERY_STRING} .
+# RewriteRule ^ %{REQUEST_URI}? [R=301,L]
 
 # 404 / 410
 ErrorDocument 404 /404.html
@@ -33,7 +32,6 @@ RewriteRule ^feed/?$ /index.xml [R=301,L]
 Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains" env=HTTPS
 Header always set X-Content-Type-Options "nosniff"
 Header always set X-Frame-Options "deny"
-Header always set X-XSS-Protection "1;mode=block"
 Header always set Referrer-Policy "no-referrer"
 Header always set X-Permitted-Cross-Domain-Policies "none"
 Header always set Permissions-Policy "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()"
@@ -55,11 +53,11 @@ Header set Cache-Control "public, max-age=3600, must-revalidate"
 </FilesMatch>
 
 # Cache pour images
-<filesMatch ".(avif|jpg|jpeg|png|gif|ico|svg|webp)$">
+<filesMatch "\.(avif|jpg|jpeg|png|gif|ico|svg|webp)$">
     Header set Cache-Control "max-age=31536000, public"
 </filesMatch>
 
 # Cache immutable pour fonts et css
-<filesMatch ".(css|woff2|js)$">
+<filesMatch "\.(css|woff2|js)$">
     Header set Cache-Control "max-age=63072000, public, immutable"
 </filesMatch>
