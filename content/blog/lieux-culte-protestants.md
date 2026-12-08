@@ -46,8 +46,7 @@ D’après Bernard Reymond, déjà cité:
 > En Suisse romande, on semble depuis deux ou trois décennies revenir de préférence à l’emploi du mot «église» pour désigner les lieux de culte protestants, rejoignant ainsi les désignations allemandes et anglaises; mais c’est en oubliant la référence théologique dont l’usage du terme «temple» peut se prévaloir.
 
 L’*Encyclopédie du protestantisme*, d’où provient cet extrait, date de 1995.
-
-Dans mes régions de Suisse romande (Neuchâtel, Jura et Jura bernois), je n’ai pas constaté ce retour.
+Dans la réalité quotidienne, il est de plus en plus fréquent d’entendre parler d’*église*, mais si le nom officiel reste *temple*.
 
 Le pasteur genevois Philippe Golaz préfère l’utilisation d’*église protestante*, tant pour des raisons théologiques que de référencement (SEO) sur le web:
 
