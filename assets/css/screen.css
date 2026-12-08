@@ -261,3 +261,19 @@ td {
     border: .15em solid var(--medium);
     padding: .2rem 1rem;
 }
+
+/* Commentaires */
+a.comment {
+    background: var(--bg2);
+    border-radius: .1rem;
+    border: .15em solid var(--txt2);
+    color: var(--txt);
+    display: block;
+    font-weight: 600;
+    margin-block: 2rem;
+    margin-inline: auto;
+    max-width: 20rem;
+    padding: .5rem;
+    text-align: center;
+    text-decoration: none;
+}
