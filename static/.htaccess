@@ -23,7 +23,8 @@ RewriteRule (.*) https://theologique.ch/$1 [R=301,L]
 
 # 404 / 410
 ErrorDocument 404 /404.html
-ErrorDocument 410 /404.html
+# Page complètement vide pour ne pas entrer dans les stats.
+# ErrorDocument 410 /404.html
 
 # Flux RSS
 RewriteRule ^feed/?$ /index.xml [R=301,L]
