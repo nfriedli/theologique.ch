@@ -1,40 +1,24 @@
 body {
-    font-family: "Atkinson Hyperlegible Next", "Roboto", ui-sans-serif, "Inter", system-ui, sans-serif;
+    font-family: "Literata", "Roboto", ui-sans-serif, "Inter", system-ui, sans-serif;
 }
 
 code,
 time {
-    font-family: "Atkinson Hyperlegible Mono", "Roboto Mono", "JetBrains Mono", ui-monospace, "Cascadia Mono", "Cascadia Code", "Consolas", monospace;
+    font-family: "Roboto Mono", "JetBrains Mono", ui-monospace, "Cascadia Mono", "Cascadia Code", "Consolas", monospace;
 }
 
 @font-face {
-    font-family: "Atkinson Hyperlegible Mono";
-    font-style: italic;
-    font-weight: 200 800;
-    font-display: swap;
-    src: url(/fonts/tss6AoFBci4C4gvhPXrt3wjT1MqSzhA4t7IIcncBiwKotF6JGQ.woff2) format("woff2");
-}
-
-@font-face {
-    font-family: "Atkinson Hyperlegible Mono";
+    font-family: "Literata";
     font-style: normal;
-    font-weight: 200 800;
+    font-weight: 200 900;
     font-display: swap;
-    src: url(/fonts/tss4AoFBci4C4gvhPXrt3wjT1MqSzhA4t7IIcncBiwKthFw.woff2) format("woff2");
+    src: url(/fonts/or3hQ6P12-iJxAIgLYTwJrU.woff2) format("woff2");
 }
 
 @font-face {
-    font-family: "Atkinson Hyperlegible Next";
+    font-family: "Literata";
     font-style: italic;
-    font-weight: 200 800;
+    font-weight: 200 900;
     font-display: swap;
-    src: url(/fonts/NaPPcYPdHfdVxJw0IfIP0lvYFqijb-UxCtm5_wdGseiMr3i-oQ.woff2) format("woff2");
-}
-
-@font-face {
-    font-family: "Atkinson Hyperlegible Next";
-    font-style: normal;
-    font-weight: 200 800;
-    font-display: swap;
-    src: url(/fonts/NaPNcYPdHfdVxJw0IfIP0lvYFqijb-UxCtm5_wdGseiJn3o.woff2) format("woff2");
+    src: url(/fonts/or3nQ6P12-iJxAIgLYT1Frcdmg.woff2) format("woff2");
 }
