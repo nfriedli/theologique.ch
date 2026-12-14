@@ -62,3 +62,17 @@ Ce n’est pas si sulfureux.
 Confiance, n’ayez pas peur!
 
 Et si j’étais journaliste, je la regarderais avant ~~d’en parler~~ de répéter des communiqués banals et des indignations convenues.
+
+---
+
+J’aime bien les série sur les ados ou pour les ados, avec mon regard d’adulte.
+Par exemple:
+
+- [13 Reasons Why](https://fr.wikipedia.org/wiki/13_Reasons_Why_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)) (saison 1)
+- [Sex Education](https://fr.wikipedia.org/wiki/Sex_Education)
+- [Quicksand](https://fr.wikipedia.org/wiki/Quicksand_(mini-s%C3%A9rie))
+- [Unbelievable](https://fr.wikipedia.org/wiki/Unbelievable)
+- [Normal People](https://fr.wikipedia.org/wiki/Normal_People_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e))
+- [Adolescence](https://fr.wikipedia.org/wiki/Adolescence_(mini-s%C3%A9rie))
+
+Vos suggestions sont bienvenues.
