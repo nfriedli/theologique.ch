@@ -12,7 +12,7 @@ time {
     font-style: normal;
     font-weight: 200 900;
     font-display: optional;
-    src: url(https://fonts.gstatic.com/s/literata/v40/or3hQ6P12-iJxAIgLYTwJrU.woff2) format("woff2");
+    src: url(/fonts/or3hQ6P12-iJxAIgLYTwJrU.woff2) format("woff2");
 }
 
 @font-face {
@@ -20,5 +20,5 @@ time {
     font-style: italic;
     font-weight: 200 900;
     font-display: optional;
-    src: url(https://fonts.gstatic.com/s/literata/v40/or3nQ6P12-iJxAIgLYT1Frcdmg.woff2) format("woff2");
+    src: url(/fonts/or3nQ6P12-iJxAIgLYT1Frcdmg.woff2) format("woff2");
 }
