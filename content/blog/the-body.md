@@ -46,7 +46,7 @@ Mais il y a surtout quelques thématiques intéressantes.
 
 - La question de la sexualité et de l’homosexualité entre ados est plutôt bien traitée.
   C’est parfois tendre et souvent respectueux.
-  J’ai parfois pensé au [traitement de l’intimité dans la série «Normal People»](https://www.radiofrance.fr/franceinter/podcasts/capture-d-ecrans/capture-d-ecrans-du-lundi-14-fevrier-2022-9349565); ce n’est pas le moindre des compliments.
+  J’ai parfois pensé au [traitement de l’intimité dans la série *Normal People*](https://www.radiofrance.fr/franceinter/podcasts/capture-d-ecrans/capture-d-ecrans-du-lundi-14-fevrier-2022-9349565); ce n’est pas le moindre des compliments.
 
 La bande originale est réussie.
 Le retour dans les années 2000 bien foutu.
@@ -56,7 +56,7 @@ Maintenant, je vais être très clair.
 Ce n’est pas un chef-d’œuvre qu’il faut absolument voir.
 Mais quand on tient un blog qui s’appelle theologique.ch, quand on voit la médiocrité ou l’absence des médias spécialisés dans le religieux sur cette série, il faut bien en dire quelque chose.
 
-Si je travaillais avec des ados, je regarderais «The Body».
+Si je travaillais avec des ados, je regarderais *The Body*.
 Si j’étais responsable de catéchisme en particulier.
 Ce n’est pas si sulfureux.
 Confiance, n’ayez pas peur!
