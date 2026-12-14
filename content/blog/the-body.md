@@ -1,6 +1,6 @@
 ---
 title: «The Body» (Netflix) est une excellente série
-description: Ni sulfureuse ni blasphématoire, la série Netflix «The Body» aborde avec justesse réalités ados, effet de groupe, emprise religieuse et sexualité.
+description: Ni sulfureuse ni blasphématoire, la série «The Body» aborde avec justesse réalités ados, effet de groupe, emprise religieuse et sexualité.
 date: 2026-12-14
 images: 
 - https://imgix.bustle.com/uploads/image/2026/11/23/fe413892/the_body_n_s1_e3_00_07_29_07rc.jpeg
