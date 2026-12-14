@@ -3,23 +3,10 @@ DefaultLanguage fr
 
 RewriteEngine On
 
-# Blocage des bots sur des trucs WordPress et le php
-# Nettoyage plus rapide (code 410 sur la 404...)
-RewriteRule (?i)^(wp-admin|wp-includes|wp-content|photos|_media|purgatoire|add-tag)(/|$) - [G,L]
-RewriteRule (?i)\.(php|phtml)$ - [G,L]
-
-# Scories de DokuWiki
-RewriteCond %{QUERY_STRING} (^|&)(do=|searchtags=) [NC]
-RewriteRule ^ - [G,L]
-
 # Renvoi vers la version https
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www. [NC]
 RewriteRule (.*) https://theologique.ch/$1 [R=301,L]
-
-# Supression des query strings
-# RewriteCond %{QUERY_STRING} .
-# RewriteRule ^ %{REQUEST_URI}? [R=301,L]
 
 # 404 / 410
 ErrorDocument 404 /404.html
@@ -31,6 +18,7 @@ RewriteRule ^feed/?$ /index.xml [R=301,L]
 
 # https://securityheaders.com/
 Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains" env=HTTPS
+Header always set Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'
 Header always set X-Content-Type-Options "nosniff"
 Header always set X-Frame-Options "deny"
 Header always set Referrer-Policy "no-referrer"
