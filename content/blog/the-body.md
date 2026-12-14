@@ -68,11 +68,16 @@ Et si j’étais journaliste, je la regarderais avant ~~d’en parler~~ de rép�
 J’aime bien les série sur les ados ou pour les ados, avec mon regard d’adulte.
 Par exemple:
 
-- [13 Reasons Why](https://fr.wikipedia.org/wiki/13_Reasons_Why_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)) (saison 1)
-- [Sex Education](https://fr.wikipedia.org/wiki/Sex_Education)
+- [Normal People](https://fr.wikipedia.org/wiki/Normal_People_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e))
 - [Quicksand](https://fr.wikipedia.org/wiki/Quicksand_(mini-s%C3%A9rie))
 - [Unbelievable](https://fr.wikipedia.org/wiki/Unbelievable)
-- [Normal People](https://fr.wikipedia.org/wiki/Normal_People_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e))
+- [Sex Education](https://fr.wikipedia.org/wiki/Sex_Education)
 - [Adolescence](https://fr.wikipedia.org/wiki/Adolescence_(mini-s%C3%A9rie))
+- [13 Reasons Why](https://fr.wikipedia.org/wiki/13_Reasons_Why_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)) (saison 1)
 
 Ainsi que [One Day](https://fr.wikipedia.org/wiki/Un_jour_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e,_2024)) qui ne se prolonge bien après l’adolescence.
+Ou [Stanger Things](https://fr.wikipedia.org/wiki/Stranger_Things) dans un genre différent.
+
+Pour les responsables de catéchisme, je vous invite à lire [Merci et longue vie au KT](https://dianefriedli.ch/merci-et-longue-vie-au-kt/).
+Il faut s’intéresser à ce qui les intéresse les ados; pas s’intéresser aux ados en tant qu’objets d’étude.
+«Aimer les ados», c’est bien plus que «lire des choses sur», «regarder des choses pour» ou «proclamer qu’ils (!) sont l’avenir» à la troisième personne sans leur parler.
