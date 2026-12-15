@@ -1,10 +1,10 @@
 ---
-title: Google Alerts et flux RSS
-description: En utilisant les motifs des recherches Google avancées, il est possible de créer des alertes sur mesure auxquelles s’abonner par flux RSS.
+title: Google Alerts et flux RSS
+description: En utilisant les motifs des recherches Google avancées, il est possible de créer des alertes sur mesure auxquelles s’abonner par flux RSS.
 date: 2026-12-15
 ---
 
-Vous lisez probablement ce billet par flux RSS vu qu’il fait partie du [RSS Club](/rss-club/).
+Vous lisez probablement ce billet par flux RSS vu qu’il fait partie du [RSS Club](/rss-club/).
 
 Si vous possédez un compte Google, vous pouvez créer des [alertes](https://www.google.ch/alerts?hl=fr).
 Par défaut, elles sont envoyées à une adresse mail.
@@ -46,9 +46,9 @@ Il vaut donc la peine de raffiner un peu, par exemple:
 "église protestante"
 ```
 
-qui ne prendra en compte que les 2 mots ensemble (grâce aux guillemets).
+qui ne prendra en compte que les 2 mots ensemble (grâce aux guillemets).
 
-Avec l’opérateur `|` (ou), ça devient vraiment intéressant avec les 4 expressions possibles:
+Avec l’opérateur `|` (ou), ça devient vraiment intéressant avec les 4 expressions possibles:
 
 ```
 "(église|paroisse) (protestante|réformée)"
@@ -74,7 +74,7 @@ Un exemple, rechercher toutes les pages qui portent à la fois EREN et Église (
 ```
 
 Vous avez compris, le truc, c’est comme pour les recherches Google avancées.
-Mais avec l’idée de disposer d’un flux RSS sur mesure et évolutif.
+Mais avec l’idée de disposer d’un flux RSS sur mesure et évolutif.
 
 ----
 
