@@ -8,7 +8,7 @@ images:
 
 Il n’y a pas beaucoup à dire pour compléter le [court billet sur le *statu quo*](https://thom4.net/2021/01/05/statu-quo/) de Thomas Parisot.
 J’y reviens souvent, je le cite souvent.
-(Le mettre en lien est la raison d'être de ce billet.)
+(Le mettre en lien est la raison d’être de ce billet.)
 Il est parfait et m’est utile.
 Je vous laisse découvrir et y réfléchir.
 
