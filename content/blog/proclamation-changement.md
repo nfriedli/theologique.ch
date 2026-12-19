@@ -149,7 +149,7 @@ Pour une nouvelle variation de la citation initiale, je proposerais:
 Pour vous laisser méditer cette phrase, je vous invite à écouter l’[interprétation de Víkingur Ólafsson](https://www.youtube.com/watch?v=c2gVYB5oZ7o) dont on dira qu’elle est remarquable.
 Absolument remarquable!
 
-{{< details summary="L’Enlèvement de Toos van der Valk (spoiler)" >}}
+{{< details summary="Ajout: L’Enlèvement de Toos van der Valk (spoiler)" >}}
 Dans la série Netflix néerlandaise [Toos: De Van der Valk ontvoering](https://www.netflix.com/title/81716314), Toos est plutôt bien traîtée par ses ravisseurs.
 
 On apprend par la police qu’ils sont violents et qu’ils ont déjà tué.
