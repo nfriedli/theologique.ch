@@ -2,6 +2,7 @@
 title: Proclamation de l’Évangile et changement
 description: Transmettre des contenus entretient l’illusion du changement. Citer des versets bibliques n’est pas la proclamation de l’Évangile.
 date: 2026-12-06
+lastMod: 2026-12-19
 images: 
 - https://cdn.pixabay.com/photo/2020/10/21/05/59/crossing-5672189_1280.jpg
 ---
@@ -134,7 +135,7 @@ Parce que j’ai changé d’une fois à l’autre.
 
 Le changement demande du temps et il ne peut être effectif que chez la personne qui l’accepte.
 C’est à elle de faire son chemin.
-Chemin des lectrices et des lecteurs.
+Chemin des lectrices et des lectToos: De Van der Valk ontvoeringeurs.
 Et chemin de deuil de Joan Didion elle-même.
 
 Second exemple, le film *Ondine* de Christian Petzold, un de mes réalisateurs préférés.
@@ -147,6 +148,16 @@ Pour une nouvelle variation de la citation initiale, je proposerais:
 
 Pour vous laisser méditer cette phrase, je vous invite à écouter l’[interprétation de Víkingur Ólafsson](https://www.youtube.com/watch?v=c2gVYB5oZ7o) dont on dira qu’elle est remarquable.
 Absolument remarquable!
+
+{{< details summary="Autre exemple récent (spoiler)" >}}
+Dans la série Netflix néerlandaise [Toos: De Van der Valk ontvoering](https://www.netflix.com/title/81716314) (L’Enlèvement de Toos van der Valk), Toos est plutôt bien traîtée par ses ravisseurs.
+
+On apprend par la police qu’ils sont violents et qu’ils ont déjà tué.
+
+À la scène suivant, on revoit Toos escortée par ses ravisseurs dans un appartement.
+Aucune violence.
+Même scène au’avant, mais tout a changé.
+{{</ details >}}
 
 ## En guise d’envoi
 
