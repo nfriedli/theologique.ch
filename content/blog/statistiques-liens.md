@@ -2,13 +2,13 @@
 title: Du bon usage des statistiques
 description: Je n’utilise plus de statistiques sur theologique.ch, sinon les logs du serveur Apache fournis par mon hébergeur Infomaniak.
 date: 2026-11-14
-lastMod: 2026-11-19
+lastMod: 2026-12-22
 images: 
 - https://cdn.pixabay.com/photo/2016/06/03/13/57/digital-marketing-1433427_1280.jpg
 aliases: ["/statistiques-liens/"]
 ---
 
-**Après quelques jours de tests, je renonce complètement aux statistiques.**
+**Après quelques jours de tests, je renonce aux statistiques sauf pour des expériences de courte durée.**
 La période d’essai a été courte et le bilan sans appel.
 Les *logs* chez mon hébergeur Infomaniak et les données de la Google Search Console me suffisent.
 En bonus, je publie de nouveau un flux RSS complet.
