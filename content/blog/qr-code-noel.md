@@ -1,15 +1,24 @@
 ---
-title: Récits de Noël en QR code
+title: Récits de Noël en QR codes
 description: Texte biblique de Noël sous forme de codes QR. Un simple lien, le texte de la traduction Louis Segond 1910 et un texte en langage simplifié (FALC).
 date: 2026-12-22
 images: 
 - https://cdn.pixabay.com/photo/2024/11/21/16/54/ai-generated-9214236_1280.jpg
 ---
 
+Je vous propose de raconter le récit de Noël en images.
+Un récit historique qui se traduit par des images magnifiques et résolument contemporaines.
+Il faut au moins cela pour lui rendre justice.
+
 Les codes QR sont souvent utilisés pour faire des liens.
 Mais ils sont avant tout une manière de coder du texte.
 
 **Attention, les 3 images ci-dessous ne sont pas libres de droits.**
+Je comprends votre frustration.
+J’ai conscience qu’elles sont beaucoup moins ringardes que bien des illustrations chrétiennes.
+Et surtout beaucoup plus belles que toutes ces merdes 💩 produites par des IA (intelligences artificielles).
+
+## Simple lien
 
 L’usage banal, c’est de faire un renvoi:
 
@@ -23,11 +32,12 @@ L’usage banal, c’est de faire un renvoi:
 Mais je trouve beaucoup plus élégant d’embarquer le texte dans le QR code.
 Il fonctionnera même après l’apocalypse, sans réseau.
 
+## Récit traditionnel
+
 Comme personne ne diffuse sa traduction sous licence libre, je me replie sur la version Louis Segond 1910.
 C’est la seule traduction utilisable librement en français.
 Elle est simplement tombée dans le domaine public.
 Voici ce texte abscons:
-
 
 {{< qr 
     alt="Récit de Noël en code QR (version Segond 1910)"
@@ -59,8 +69,10 @@ Marie gardait toutes ces choses, et les repassait dans son cœur.
 Et les bergers s’en retournèrent, glorifiant et louant Dieu pour tout ce qu’ils avaient entendu et vu, et qui était conforme à ce qui leur avait été annoncé.
 {{</ qr >}}
 
-Comme les IA (intelligences artificielles) n’ont pas vraiment de copyright, j’ai fait transformer le texte Segond en version simplifiée.
-Pas vraiment FALC (facile à lire et à comprendre), mais plus simple que le texte précédent:
+## Récit simplifié
+
+Comme les IA n’ont pas vraiment de copyright, j’ai fait transformer le texte Segond en version simplifiée par Gemini.
+Pas vraiment FALC (facile à lire et à comprendre), mais plus simple --- donc plus beau --- que le texte précédent:
 
 {{< qr 
     alt="Récit de Noël en code QR (version simplifiée)"
@@ -117,8 +129,10 @@ Ils remercient Dieu et le louent.
 Tout s’est passé comme l’ange l’avait annoncé.
 {{</ qr >}}
 
+## Envoi
+
 Merci aux traductrices et traducteurs, aux exégètes, aux sociétés bibliques, aux universités, etc. qui trouvent normal de ne pas verser leur travail (souvent soutenu par des fonds publics) dans le domaine public.
 
-C’est pour être aussi obtus que ces doctes personnes et savantes institutions que j’ai décidé de ne pas libérer ces pourtant images construites sur des textes libres!
+C’est pour être aussi obtus que ces doctes personnes et savantes institutions que j’ai décidé de ne pas libérer ces images, pourtant construites sur des textes libres!
 
 Visiblement, prendre des décisions absurdes donne une sorte de contenance...
