@@ -52,7 +52,7 @@ J’essaie de ne pas avoir la flemme de m’y intéresser.
 Je leur ai demandé:
 
 - de lire tous les billets de mon blog
-- d’attribuer des tags (3 au maximum par article)
+- d’attribuer des tags (3 au maximum par article)
 - de me proposer une nouvelle méta-description
 
 En quelques minutes, ces outils ont fait le boulot.

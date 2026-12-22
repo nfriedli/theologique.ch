@@ -55,13 +55,13 @@ Avec l’opérateur `|` (ou), ça devient vraiment intéressant avec les 4 expr
 ```
 
 Le mieux serait de créer quelque chose de plus universel avec la prise en compte des pluriels (et l’opérateur `OR` semble plus fiable que `|`).
-L’expression suivante prend en compte 16 cas théoriques, avec les pluriels mal accordés:
+L’expression suivante prend en compte 16 cas théoriques, avec les pluriels mal accordés:
 
 ```
 "(église OR églises OR paroisse OR paroisses) (protestante OR protestantes OR réformée OR réformées)"
 ```
 
-Et là, je dispose d’une [URL de flux RSS](https://www.google.ch/alerts/feeds/18109434014819604878/4345081698833414392) qui correspond à 4 recherches.
+Et là, je dispose d’une [URL de flux RSS](https://www.google.ch/alerts/feeds/18109434014819604878/4345081698833414392) qui correspond à 4 recherches.
 
 Vous pouvez bien entendu utiliser cette URL, tout en sachant que je peux la modifier en tout temps ou la supprimer.
 La meilleure solution est donc de vous créer vos expressions de recherche.

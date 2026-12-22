@@ -10,12 +10,12 @@ Selon Wikipédia:
 
 > Le syndrome FOMO (parfois écrit FoMO, FoMo ou Fomo), de l’anglais *fear of missing out* (peur de rater quelque chose), ou anxiété de ratage, est une expérience émotionnelle contemporaine: une forme d’anxiété caractérisée par la peur constante de manquer une nouvelle importante ou un autre événement quelconque donnant une occasion d’interagir socialement. Le FOMO s’est développé avec la diffusion des médias mobiles personnels intelligents et interconnectés, et il est lié à de nouvelles formes de socialisation, et il contribue à une forme nouvelle de conformisme, lié à la peur d’être laissé de côté.
 
-Je retiens 2 termes de cette définition: peur et conformisme.
+Je retiens 2 termes de cette définition: peur et conformisme.
 
 ## Les internautes avaient peur
 
 L’originalité des réseaux sociaux à leurs débuts, c’est que les internautes publiaient.
-De personnes qui ne s’étaient jamais exprimées en ligne proposaient des contenus.
+Des personnes qui ne s’étaient jamais exprimées en ligne proposaient des contenus.
 
 Ainsi, les internautes (vous, moi, nos voisines et voisins) étaient à la fois créateurs et créatrices de contenu.
 Et consommateurs ou consommatrices.

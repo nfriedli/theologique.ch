@@ -29,7 +29,7 @@ Je trouve complètement ridicule de mettre un bout de papier dans mon porte-monn
 Si je mets ceci sur mon site web, c’est clair, non?
 Elles sont là.
 Accessibles à toutes et à tous sans délai.
-Je pourrais les signer avec [GnuPG](https://fr.wikipedia.org/wiki/GNU_Privacy_Guard), mais ça ne vaudrait rien en ce sombre Moyen-Âge.
+Je pourrais les signer avec [GnuPG](https://fr.wikipedia.org/wiki/GNU_Privacy_Guard), mais ça ne vaudrait rien en ce sombre Moyen Âge.
 
 **Toutefois, je considère que cette page est valide.
 Si ce n’est pas aux yeux de la loi, au moins à ceux de mes proches.**
@@ -110,7 +110,7 @@ Si j’ai un accident en montagne, pas besoin d’aller chercher un document dan
 {{< /details >}}
 
 {{< details summary="Pourquoi elle est plus fiable?" name="faq" >}}
-Il est plus difficile de modifier cette page que de faire disparaître des documents papiers.
+Il est plus difficile de modifier cette page que de faire disparaître des documents papier.
 
 Si mes proches n’étaient pas d’accord avec mes positions, il serait facile de jeter la carte de donneur qui se trouve sur moi.
 Ou de prétendre que rien n’a été trouvé.
@@ -154,7 +154,7 @@ Comme déjà dit, je porte ma carte de donneur d’organes.
 
 ## Bonus
 
-Le porte-monnaie (ou le porte-cartes ou le portefeuille) sont les endroits de toute évidence «visités» en premier par les équipes médicales.
+Le porte-monnaie (ou le porte-cartes ou le portefeuille) est de toute évidence l’endroit «visité» en premier par les équipes médicales.
 Si j’y mettais une mention de mes directives anticipées, je le ferais par un QR code avec ma signature (et le lien visible `https://theologique.ch/death/`):
 
 {{< qr

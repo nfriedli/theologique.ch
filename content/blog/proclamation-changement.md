@@ -69,7 +69,7 @@ Quelques exemples:
 
 - Une prédication du dimanche avec une belle exégèse et des étymologies brillantes.
   Le commentaire à la sortie pourrait être: «Remarquable. Absolument remarquable!»
-  Mais quand on demande pourquoi, il ne reste pas grand chose des finesses de la grammaire grecque ou hébraïque.
+  Mais quand on demande pourquoi, il ne reste pas grand’chose des finesses de la grammaire grecque ou hébraïque.
 
 - La lecture d’un extrait biblique dans un entretien d’aumônerie.
   Le commentaire pourrait être: «Ça m’a fait du bien.»
@@ -135,7 +135,7 @@ Parce que j’ai changé d’une fois à l’autre.
 
 Le changement demande du temps et il ne peut être effectif que chez la personne qui l’accepte.
 C’est à elle de faire son chemin.
-Chemin des lectrices et des lectToos: De Van der Valk ontvoeringeurs.
+Chemin des lectrices et des lecteurs.
 Et chemin de deuil de Joan Didion elle-même.
 
 Second exemple, le film *Ondine* de Christian Petzold, un de mes réalisateurs préférés.
@@ -150,7 +150,7 @@ Pour vous laisser méditer cette phrase, je vous invite à écouter l’[interpr
 Absolument remarquable!
 
 {{< details summary="Ajout: L’Enlèvement de Toos van der Valk (spoiler)" >}}
-Dans la série Netflix néerlandaise [Toos: De Van der Valk ontvoering](https://www.netflix.com/title/81716314), Toos est plutôt bien traîtée par ses ravisseurs.
+Dans la série Netflix néerlandaise [Toos: De Van der Valk ontvoering](https://www.netflix.com/title/81716314), Toos est plutôt bien traitée par ses ravisseurs.
 
 On apprend par la police qu’ils sont violents et qu’ils ont déjà tué.
 

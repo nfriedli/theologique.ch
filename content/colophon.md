@@ -9,7 +9,7 @@ Ce site est simple et efficace.
 Il fait la part belle au texte.
 Je ne suis pas opposé à l’utilisation d’images, à condition qu’elles apportent des informations utiles.
 
-theologique.ch est créé avec l’excellent [Hugo](https://gohugo.io/), un générateur de sites statique rapide.
+theologique.ch est créé avec l’excellent [Hugo](https://gohugo.io/), un générateur de sites statiques rapide.
 Il a été compilé avec la version {{< version >}}.
 
 Les sources de theologique.ch sont suivies dans un [dépôt GitHub](https://github.com/nfriedli/theologique.ch).

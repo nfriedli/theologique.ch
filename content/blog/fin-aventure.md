@@ -1,6 +1,6 @@
 ---
 title: Fin de l’aventure (ou pas)
-description: Ce site est né le 14 mai 2009. Il est mort le 25 novembre 2026 dans l’indifférence générale. Dans l’espérance de sa résurrection.
+description: Ce site est né le 14 mai 2009. Il est mort le 25 novembre 2026 dans l’indifférence générale. Dans l’espérance de sa résurrection.
 date: 2026-11-25
 aliases: ["/fin-aventure/"]
 ---

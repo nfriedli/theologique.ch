@@ -13,7 +13,7 @@ Vous la trouverez:
 - sur [Instagram](https://www.instagram.com/p/DgK6vhVDYwR/)
 - via [Imginn](https://imginn.com/p/DgK6vhVDYwR/) (si vous n’utilisez pas Insta)
 
-**C’est plutôt bien réalisé, joliment fait, avec des bonnes idées.**
+**C’est plutôt bien réalisé, joliment fait, avec de bonnes idées.**
 Cela m’a rappelé ce vieux [profil Facebook de Jésus](https://www.digitalmarmelade.com/page_facebook_jesus/).
 Je suis toutefois resté sur ma faim.
 
@@ -25,13 +25,13 @@ Parce que je sais que c’est toujours facile de dire ce qu’il faudrait faire 
 
 La publication est composée de 7 images:
 
-- 2 d’introduction (la seconde est inutile)
+- 2 d’introduction (la seconde est inutile)
 - 4 profils qui sont le corps du contenu
 - 1 image finale (la relance «Qui ajouteriez-vous?» est typique des réseaux sociaux mais me paraît inutile)
 
 Comme je trouve le concept bien, j’aurais imaginé autre chose pour l’améliorer un peu.
 
-Plutôt que de mettre tous les réformateurs et réformatrice dans un seul post, il était possible de créer **un post par personnalité**.
+Plutôt que de mettre tous les réformateurs et réformatrices dans un seul post, il était possible de créer **un post par personnalité**.
 Puis de lier ces posts par un **hashtag dédié**, par exemple #SiInstagramAvaitExiste.
 Les hashtags actuels de la publication ne sont pas très percutants.
 
@@ -41,13 +41,13 @@ Ou alors de plusieurs images, par exemple:
 
 - si Luther avait utilisé Instagram
 - profil de Luther
-- 1+ publications de Luther
+- 1+ publications de Luther
 
 Il me semble que le travail additionnel pour le titre et la publication serait minime par rapport à la création du profil.
 Mais ce n’est pas moi qui fais…
 
 Surtout, j’aurais utilisé un hashtag plus spécifique que les actuels.
-Mais assez générique, donc pas limité aux réformateurs et réformatrice.
+Mais assez générique, donc pas limité aux réformateurs et réformatrices.
 Parce que cette série de profils pourrait s’étendre longuement.
 Si le format plaît, il peut proposer des profils de prophètes, de chrétien·ne·s célèbres, le bœuf de la crèche, Judas, etc.
 **Ce serait alors une *série à durée indéterminée* plutôt qu’un *one shot*** (mais peut-être que d’autres publications sont prévues).

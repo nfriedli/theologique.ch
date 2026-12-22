@@ -1,6 +1,6 @@
 ---
 title: Travailler au statu quo
-description: Le statut quo n’est pas une démarche passive, c’est de l’énergie déployée pour que rien ne bouge. C’est actif et nocif.
+description: Le statu quo n’est pas une démarche passive, c’est de l’énergie déployée pour que rien ne bouge. C’est actif et nocif.
 date: 2026-12-15
 images: 
 - https://cdn.pixabay.com/photo/2021/10/30/13/13/cairn-6754295_1280.jpg

@@ -25,7 +25,7 @@ Les URL testées sont:
 Par la suite, les sites sont classés du meilleur au moins bon.
 Ils sont anonymisés et leur ordre n’est pas celui de la liste ci-dessus.
 
-Les tests ont été effectués le 1er décembre 2026.
+Les tests ont été effectués le 1er décembre 2026.
 Ils sont basiques, avec des outils automatisés.
 
 ## WAVE

@@ -29,7 +29,7 @@ Si vous souhaitez me solliciter sérieusement pour 2027, merci de lire d’abord
   À mes yeux, une élection sans projet n’a simplement aucune valeur.
   Ne rien proposer pour être élu·e… l’appel du vide.
 
-- Je sais que je ne serais de toutes façons pas élu.
+- Je sais que je ne serais de toute façon pas élu.
   Parce que je travaille dans le service de communication de l’EREN.
   Les paroisses et les député·e·s ne nous aiment pas et le rappellent avec régularité.
   Mais surtout, ce que je proposerais dans mon programme serait inacceptable pour le Synode (mais salutaire pour l’EREN).

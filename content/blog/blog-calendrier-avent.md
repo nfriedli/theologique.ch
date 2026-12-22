@@ -44,7 +44,7 @@ J’y ai un peu pensé et je sais que je ne souhaite pas réfléchir chaque jour
 En conséquence, si je produis quelque chose, ce sera cyclique ou «mécanique»:
 
 - 6 séries de 4 billets
-- 4 séries de 6 billets
+- 4 séries de 6 billets
 
 Par exemple, refaire 6 fois la boucle, c’est la modalité que je préfère:
 

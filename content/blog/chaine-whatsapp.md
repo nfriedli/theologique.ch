@@ -11,7 +11,6 @@ Comme mon idée est de publier [100 billets en 1 année](/blog/100daystooffloa
  **La chaîne WhatsApp theologique.ch n’existe plus** mais la FAQ (foire aux questions) reste utile.
 La réflexion se poursuit avec [Trouver des refuges et des lieux de conversation](/blog/dark-social/).
 
-
 ## Pour vous abonner à la chaîne
 
 Voici l’ancien lien vers la chaîne WhatsApp theologique.ch: <https://whatsapp.com/channel/0029Vb9TN1O90x2tXORiIC03>.
