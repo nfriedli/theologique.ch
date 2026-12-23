@@ -8,8 +8,11 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www. [NC]
 RewriteRule (.*) https://theologique.ch/$1 [R=301,L]
 
-# Désindexation rapide des URL avec paramètres (410 Gone)
-RewriteCond %{QUERY_STRING} .+
+# Désindexation rapide des URL avec QS (410 Gone)
+# Toutes les QS (très radical, aussi les UTM)
+# RewriteCond %{QUERY_STRING} .+
+# Sélection de QS pour scories DokuWiki
+RewriteCond %{QUERY_STRING} (^|&)(tab|do|ns|image)= [NC]
 RewriteRule ^ - [G,L]
 
 # 404 / 410
