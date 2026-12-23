@@ -8,10 +8,13 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www. [NC]
 RewriteRule (.*) https://theologique.ch/$1 [R=301,L]
 
+# Désindexation rapide des URL avec paramètres (410 Gone)
+RewriteCond %{QUERY_STRING} .+
+RewriteRule ^ - [G,L]
+
 # 404 / 410
 ErrorDocument 404 /404.html
-# Page complètement vide pour ne pas entrer dans les stats.
-# ErrorDocument 410 /404.html
+ErrorDocument 410 /404.html
 
 # Flux RSS
 RewriteRule ^feed/?$ /index.xml [L]
