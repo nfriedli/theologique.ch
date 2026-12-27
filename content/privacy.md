@@ -11,13 +11,7 @@ Point final.
 
 ## Statistiques
 
-En principe, theologique.ch n’utilise pas de statistiques.
-
-theologique.ch peut utiliser des statistiques éthiques fournies par [Plausible](https://plausible.io/) pour des périodes de tests.
-Ce service respecte la vie privée:
-
-- [Privacy policy](https://plausible.io/privacy)
-- [Data policy](https://plausible.io/data-policy)
+theologique.ch n’utilise pas de statistiques.
 
 ## Cookies
 

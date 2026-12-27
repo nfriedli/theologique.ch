@@ -8,7 +8,7 @@ images:
 aliases: ["/statistiques-liens/"]
 ---
 
-**Après quelques jours de tests, je renonce aux statistiques sauf pour des expériences de courte durée.**
+**Après quelques jours de tests, je renonce aux statistiques.**
 La période d’essai a été courte et le bilan sans appel.
 Les *logs* chez mon hébergeur Infomaniak et les données de la Google Search Console me suffisent.
 En bonus, je publie de nouveau un flux RSS complet.
