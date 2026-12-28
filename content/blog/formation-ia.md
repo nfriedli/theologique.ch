@@ -21,7 +21,7 @@ C’est l’occasion de comprendre une fois pour toutes que l’IA est beaucoup 
 En effet, les IAg (intelligences artificielles génératives) qui s’appuient sur des LLM (grands modèles de langage), ne sont qu’une toute petite partie de l’IA.
 C’est une première étape.
 
-Ensuite, vous pouvez prendre le temps de regarder [Généalogie des grands modèles de langage](https://www.youtube.com/watch?v=PUxgpy81Cnc).
+Ensuite, vous pouvez prendre le temps de regarder [Généalogie des grands modèles de langage 📺](https://www.youtube.com/watch?v=PUxgpy81Cnc).
 Une vidéo passionnante par l’excellent [Monsieur Phi](https://monsieurphi.com/).
 
 ## Comprendre les enjeux de l’IA

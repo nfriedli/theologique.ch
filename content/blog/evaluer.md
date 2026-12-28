@@ -9,11 +9,11 @@ images:
 Ces derniers temps, j’ai entendu pas mal de trucs nuls aux quelques cultes auxquels j’ai participé.
 Par exemple:
 
-- un culte jeunesse plein de [guimauve dégoulinante](https://www.youtube.com/watch?v=4kqJ8s8YeL0) que personne ne chante (j’y suis allé pour ma fille encore en catéchisme à l’époque)
+- un culte jeunesse plein de [guimauve dégoulinante 📺](https://www.youtube.com/watch?v=4kqJ8s8YeL0) que personne ne chante (j’y suis allé pour ma fille encore en catéchisme à l’époque)
 - un culte de lancement de catéchisme lamentable que son responsable espérait festif (j’y suis allé pour mon fils qui y recevait un diplôme)
 - un culte avec un *cantique du mois* sans intérêt (que personne n’aurait choisi même sous la torture et dont on comprend pourquoi il est tombé dans l’oubli)
 - une soirée de Réveillon de qualité, mais avec le pire organiste actuellement en vie (j’y suis allé, hélas)
-- un des chefs-d'œuvre ci-dessus a réussi l'exploit de proposer 2 chants des la liste noires des pires déchets musicaux (*Trouver dans ma vie ta présence* et *Comme un souffle fragile*)
+- un des chefs-d’œuvre ci-dessus a réussi l’exploit de proposer 2 chants des la liste noires des pires déchets musicaux (*Trouver dans ma vie ta présence* et *Comme un souffle fragile*)
 
 Même quand on ne participe pas, on peut découvrir des prouesses:
 
