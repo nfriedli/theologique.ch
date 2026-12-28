@@ -3,13 +3,14 @@ title: Évaluer une célébration
 description: Entre langue de bois et silence poli, les célébrations échappent à tout retour. Proposition concrète et anonyme pour évaluer un culte par QR code.
 date: 2026-12-28
 images: 
+- https://cdn.pixabay.com/photo/2017/08/02/19/11/marshmallow-2572978_1280.jpg
 - https://cdn.pixabay.com/photo/2016/08/15/10/17/survey-1594962_1280.jpg
 ---
 
 Ces derniers temps, j’ai entendu pas mal de trucs nuls aux quelques cultes auxquels j’ai participé.
 Par exemple:
 
-- un culte jeunesse plein de [guimauve dégoulinante 📺](https://www.youtube.com/watch?v=4kqJ8s8YeL0) que personne ne chante (j’y suis allé pour ma fille encore en catéchisme à l’époque)
+- un culte jeunesse plein de [guimauve dégoulinante](https://www.youtube.com/watch?v=4kqJ8s8YeL0) que personne ne chante (j’y suis allé pour ma fille encore en catéchisme à l’époque)
 - un culte de lancement de catéchisme lamentable que son responsable espérait festif (j’y suis allé pour mon fils qui y recevait un diplôme)
 - un culte avec un *cantique du mois* sans intérêt (que personne n’aurait choisi même sous la torture et dont on comprend pourquoi il est tombé dans l’oubli)
 - une soirée de Réveillon de qualité, mais avec le pire organiste actuellement en vie (j’y suis allé, hélas)
@@ -44,7 +45,8 @@ Il faut:
 Donc, je ferais des formulaires par lieux, pour ne pas avoir de maintenance.
 Le QR code reste toujours le même, le questionnaire peut durer des mois sans changements.
 
-J’ai fait un exemple pour le temple d’Auvernier, le lieu où a sévi l’organiste de la mort: <https://forms.gle/N1TpRUaXVJZCJS989>
+J’ai fait un exemple de [formulaire pour le temple d’Auvernier](https://forms.gle/N1TpRUaXVJZCJS989), le lieu où a sévi l’organiste de la mort.
+Il est aussi disponible par code QR:
 
 {{< qr
     text="https://forms.gle/N1TpRUaXVJZCJS989"

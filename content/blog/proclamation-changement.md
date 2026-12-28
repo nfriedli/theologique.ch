@@ -146,7 +146,7 @@ Pour une nouvelle variation de la citation initiale, je proposerais:
 
 > Inutile de tout changer, si je change moi-même.
 
-Pour vous laisser méditer cette phrase, je vous invite à écouter l’[interprétation de Víkingur Ólafsson 📺](https://www.youtube.com/watch?v=c2gVYB5oZ7o) dont on dira qu’elle est remarquable.
+Pour vous laisser méditer cette phrase, je vous invite à écouter l’[interprétation de Víkingur Ólafsson](https://www.youtube.com/watch?v=c2gVYB5oZ7o) dont on dira qu’elle est remarquable.
 Absolument remarquable!
 
 {{< details summary="Ajout: L’Enlèvement de Toos van der Valk (spoiler)" >}}
