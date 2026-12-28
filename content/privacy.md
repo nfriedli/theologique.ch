@@ -2,7 +2,7 @@
 title: Vie privée & confidentialité des données
 description: Le respect de votre vie privée est total. Ce n’est pas du baratin, mais la réalité. Point final.
 date: 2026-10-31
-lastMod: 2026-12-22
+lastMod: 2026-12-28
 ---
 
 Le respect de votre vie privée est total.  
@@ -11,7 +11,9 @@ Point final.
 
 ## Statistiques
 
-theologique.ch n’utilise pas de statistiques.
+theologique.ch n’utilise pas de statistiques intrusives.
+
+Je me permets d'effectuer des tests avec des outils respectueux comme [GoatCounter](https://www.goatcounter.com/), [NeatStats](https://neatstats.net/) ou [Plausible](https://plausible.io/).
 
 ## Cookies
 
