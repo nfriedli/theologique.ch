@@ -6,13 +6,17 @@ images:
 - https://cdn.pixabay.com/photo/2016/08/15/10/17/survey-1594962_1280.jpg
 ---
 
-Ces derniers temps, j’ai entendu pas mal de trucs nuls aux quelques cultes auxquels j’ai participé ou non.
+Ces derniers temps, j’ai entendu pas mal de trucs nuls aux quelques cultes auxquels j’ai participé.
 Par exemple:
 
 - un culte jeunesse plein de [guimauve dégoulinante](https://www.youtube.com/watch?v=4kqJ8s8YeL0) que personne ne chante (j’y suis allé pour ma fille encore en catéchisme à l’époque)
 - un culte de lancement de catéchisme lamentable que son responsable espérait festif (j’y suis allé pour mon fils qui y recevait un diplôme)
 - un culte avec un *cantique du mois* sans intérêt (que personne n’aurait choisi même sous la torture et dont on comprend pourquoi il est tombé dans l’oubli)
 - une soirée de Réveillon de qualité, mais avec le pire organiste actuellement en vie (j’y suis allé, hélas)
+- un des chefs-d'œuvre ci-dessus a réussi l'exploit de proposer 2 chants des la liste noires des pires déchets musicaux (*Trouver dans ma vie ta présence* et *Comme un souffle fragile*)
+
+Même quand on ne participe pas, on peut découvrir des prouesses:
+
 - une [prestatation](https://imginn.com/p/DhXoHG8Dx7x/) qui ferait bonne figure dans *Le Père Noël est une ordure* (que je regrette de ne pas avoir vécue en direct)
 
 Bref.
@@ -20,9 +24,9 @@ Plein de choses à dire, et jamais l’occassion de le dire.
 Rien n’est pensé pour récolter des retours, postitifs comme négatifs.
 
 Si tu te plains, on te dit que tu es le seul à te plaindre (car personne ne dit rien).
-Si tu ne dis rien, on te dit qu’on n’a jamais rien entendu de problématique (puisque tout le monde se tait)
+Si tu ne dis rien, on te dit qu’on n’a jamais rien entendu de problématique (puisque tout le monde se tait).
 Donc tu te barres (et on te dit que ta voix ne compte plus).
-Tout va bien dans ce système très sain.
+Tout va bien dans ce système bien conçu et très sain.
 
 On préfère ne rien évaluer, c’est plus confortable.
 On préfère affirmer que tout va bien, c’est plus rassurant.
