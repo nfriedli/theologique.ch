@@ -13,7 +13,7 @@ Point final.
 
 theologique.ch n’utilise pas de statistiques intrusives.
 
-Je me permets d'effectuer des tests avec des outils respectueux comme [GoatCounter](https://www.goatcounter.com/), [NeatStats](https://neatstats.net/) ou [Plausible](https://plausible.io/).
+Je me permets d’effectuer des tests avec des outils respectueux comme [GoatCounter](https://www.goatcounter.com/), [NeatStats](https://neatstats.net/) ou [Plausible](https://plausible.io/).
 
 ## Cookies
 

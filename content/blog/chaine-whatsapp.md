@@ -22,7 +22,6 @@ Elle est aussi accessible par code QR pour celles et ceux qui lisent sur grand 
 
 {{< qr
     text="https://whatsapp.com/channel/0029Vb9TN1O90x2tXORiIC03"
-    scale=8
     targetDir="/images/"
     alt="Lien vers la chaîne WhatsApp de theologique.ch"
 />}}
