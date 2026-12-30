@@ -1,23 +1,10 @@
 body {
-  font-family: "Roboto", ui-sans-serif, "Inter", "Geist", system-ui, sans-serif;
-  font-variant-numeric: oldstyle-nums proportional-nums;
+  font-family: "Roboto", ui-sans-serif, "Inter", system-ui, sans-serif;
   font-synthesis: none;
 }
 
-a {
-  font-variant-numeric: lining-nums proportional-nums;
-}
-
 code,
-kbd,
 pre,
-samp,
 time {
-  font-family: "Roboto Mono", "JetBrains Mono", ui-monospace, "Geist Mono", "Cascadia Mono", "Cascadia Code", "Consolas", monospace;
-  font-variant-ligatures: none;
-  font-variant-numeric: lining-nums tabular-nums;
-}
-
-table {
-  font-variant-numeric: oldstyle-nums tabular-nums;
+  font-family: "Roboto Mono", "JetBrains Mono", ui-monospace, "Cascadia Mono", "Cascadia Code", "Consolas", monospace;
 }
