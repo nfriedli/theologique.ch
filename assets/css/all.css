@@ -1,21 +1,11 @@
 body {
   font-family: "Roboto", ui-sans-serif, "Inter", system-ui, sans-serif;
+  font-synthesis: none;
 }
 
 code,
 pre,
 time {
   font-family: "Roboto Mono", "JetBrains Mono", ui-monospace, "Cascadia Mono", "Cascadia Code", "Consolas", monospace;
-}
-
-h1, h2, h3, h4 {
-  font-family: "Bricolage Grotesque", "Roboto", ui-sans-serif, "Inter", system-ui, sans-serif;
-}
-
-@font-face {
-  font-display: optional;
-  font-family: "Bricolage Grotesque";
-  font-style: normal;
-  font-weight: 700;
-  src: url("/fonts/bricolage-grotesque-v10-latin-700.woff2") format("woff2");
+  font-variant-ligatures: none;
 }
