@@ -1,10 +1,10 @@
 ---
 title: Évaluer une célébration 
-description: Entre langue de bois et silence poli, les célébrations échappent à tout retour. Proposition concrète et anonyme pour évaluer un culte par QR code.
+description: Entre langue de bois et silence poli, les célébrations échappent à tout retour. Proposition concrète et anonyme pour évaluer un culte par QR code.
 date: 2026-12-28
+lastMod: 2026-12-30
 images: 
 - https://cdn.pixabay.com/photo/2017/08/02/19/11/marshmallow-2572978_1280.jpg
-- https://cdn.pixabay.com/photo/2016/08/15/10/17/survey-1594962_1280.jpg
 ---
 
 Ces derniers temps, j’ai entendu pas mal de trucs nuls aux quelques cultes auxquels j’ai participé.
@@ -14,7 +14,7 @@ Par exemple:
 - un culte de lancement de catéchisme lamentable que son responsable espérait festif (j’y suis allé pour mon fils qui y recevait un diplôme)
 - un culte avec un *cantique du mois* sans intérêt (que personne n’aurait choisi même sous la torture et dont on comprend pourquoi il est tombé dans l’oubli)
 - une soirée de Réveillon de qualité, mais avec le pire organiste actuellement en vie (j’y suis allé, hélas)
-- un des chefs-d’œuvre ci-dessus a réussi l’exploit de proposer 2 chants des la liste noires des pires déchets musicaux (*Trouver dans ma vie ta présence* et *Comme un souffle fragile*)
+- un des chefs-d’œuvre ci-dessus a réussi l’exploit de proposer 2 chants des la liste noires des pires déchets musicaux (*Trouver dans ma vie ta présence* et *Comme un souffle fragile*)
 
 Même quand on ne participe pas, on peut découvrir des prouesses:
 
@@ -38,15 +38,17 @@ Quand je suis seul avec moi, je n’ai plus rien à craindre.
 Je souhaiterais quand même pouvoir évaluer des célébrations et j’ai un peu réfléchi au truc.
 Il faut:
 
-- que ce soit rapide (quelques réponses, aucune obligatoire)
-- que ce soit simple (scanner un code et quelques clics, pas de texte à écrire)
-- que ce soit anonyme (je peux ajouter mon nom dans un commentaire si je le souhaite)
+- que ce soit **rapide** (quelques réponses, aucune obligatoire)
+- que ce soit **simple** (scanner un code et quelques clics, pas de texte à écrire)
+- que ce soit **anonyme** (je peux ajouter mon nom dans un commentaire si je le souhaite)
 
-Donc, je ferais des formulaires par lieux, pour ne pas avoir de maintenance.
-Le QR code reste toujours le même, le questionnaire peut durer des mois sans changements.
+**Je ferais des formulaires par lieux, pour ne pas avoir de maintenance**.
+Le QR code reste toujours le même, le questionnaire peut durer des mois sans changements.
+Il est possible de faire une belle impression, plastifiée, bien posée, etc.
 
-J’ai fait un exemple de [formulaire pour le temple d’Auvernier](https://forms.gle/N1TpRUaXVJZCJS989), le lieu où a sévi l’organiste de la mort.
-Il est aussi disponible par code QR:
+J’ai fait un exemple de [formulaire pour le temple d’Auvernier](https://forms.gle/N1TpRUaXVJZCJS989) (le lieu où a sévi l’organiste de la mort).
+Ce lien est fonctionnel.
+Il est aussi disponible par code QR:
 
 {{< qr
     text="https://forms.gle/N1TpRUaXVJZCJS989"
@@ -54,6 +56,10 @@ Il est aussi disponible par code QR:
     alt="Lien vers un questionnaire pour le temple d’Auvernier"
 />}}
 
-Ensuite, on peut débattre de catégories à évaluer, des 5 étoiles ou des 4 niveaux.
+Ensuite, on peut débattre de catégories à évaluer, des 5 étoiles ou des 4 niveaux.
 Je ne suis pas spécialiste de ce genre d’évaluations.
 À défaut, j’essaie de réfléchir et de proposer.
+
+Il me semble que c’est facile à comprendre, rapide à remplir et anonyme
+C’est un premier jet suffisant pour tenter d’obtenir des retours.
+Reste à vouloir recevoir des évaluations...
